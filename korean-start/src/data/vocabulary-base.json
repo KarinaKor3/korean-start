@@ -1,0 +1,492 @@
+[
+  {
+    "id": "greet-1",
+    "theme": "greetings",
+    "korean": "안녕하세요",
+    "translation": "Здравствуйте",
+    "transcription": "Аннёнъхасэё"
+  },
+  {
+    "id": "greet-2",
+    "theme": "greetings",
+    "korean": "안녕",
+    "translation": "Привет / Пока (неформально)",
+    "transcription": "Аннён"
+  },
+  {
+    "id": "greet-3",
+    "theme": "greetings",
+    "korean": "감사합니다",
+    "translation": "Спасибо",
+    "transcription": "Камсахамнида"
+  },
+  {
+    "id": "greet-4",
+    "theme": "greetings",
+    "korean": "고맙습니다",
+    "translation": "Благодарю",
+    "transcription": "Комапсымнида"
+  },
+  {
+    "id": "greet-5",
+    "theme": "greetings",
+    "korean": "죄송합니다",
+    "translation": "Извините",
+    "transcription": "Чвесонъхамнида"
+  },
+  {
+    "id": "greet-6",
+    "theme": "greetings",
+    "korean": "실례합니다",
+    "translation": "Простите (вежливо привлечь внимание)",
+    "transcription": "Силлехамнида"
+  },
+  {
+    "id": "greet-7",
+    "theme": "greetings",
+    "korean": "네",
+    "translation": "Да",
+    "transcription": "Не"
+  },
+  {
+    "id": "greet-8",
+    "theme": "greetings",
+    "korean": "아니요",
+    "translation": "Нет",
+    "transcription": "Аниё"
+  },
+  {
+    "id": "greet-9",
+    "theme": "greetings",
+    "korean": "안녕히 가세요",
+    "translation": "До свидания (уходящему)",
+    "transcription": "Аннёнъи касэё"
+  },
+  {
+    "id": "greet-10",
+    "theme": "greetings",
+    "korean": "안녕히 계세요",
+    "translation": "До свидания (остающемуся)",
+    "transcription": "Аннёнъи кэсэё"
+  },
+  {
+    "id": "num-1",
+    "theme": "numbers",
+    "korean": "하나",
+    "translation": "Один",
+    "transcription": "Хана"
+  },
+  {
+    "id": "num-2",
+    "theme": "numbers",
+    "korean": "둘",
+    "translation": "Два",
+    "transcription": "Туль"
+  },
+  {
+    "id": "num-3",
+    "theme": "numbers",
+    "korean": "셋",
+    "translation": "Три",
+    "transcription": "Сет"
+  },
+  {
+    "id": "num-4",
+    "theme": "numbers",
+    "korean": "넷",
+    "translation": "Четыре",
+    "transcription": "Нет"
+  },
+  {
+    "id": "num-5",
+    "theme": "numbers",
+    "korean": "다섯",
+    "translation": "Пять",
+    "transcription": "Тасот"
+  },
+  {
+    "id": "num-6",
+    "theme": "numbers",
+    "korean": "여섯",
+    "translation": "Шесть",
+    "transcription": "Ёсот"
+  },
+  {
+    "id": "num-7",
+    "theme": "numbers",
+    "korean": "일곱",
+    "translation": "Семь",
+    "transcription": "Ильгоп"
+  },
+  {
+    "id": "num-8",
+    "theme": "numbers",
+    "korean": "여덟",
+    "translation": "Восемь",
+    "transcription": "Ёдоль"
+  },
+  {
+    "id": "num-9",
+    "theme": "numbers",
+    "korean": "아홉",
+    "translation": "Девять",
+    "transcription": "Ахоп"
+  },
+  {
+    "id": "num-10",
+    "theme": "numbers",
+    "korean": "열",
+    "translation": "Десять",
+    "transcription": "Ёль"
+  },
+  {
+    "id": "num-11",
+    "theme": "numbers",
+    "korean": "백",
+    "translation": "Сто",
+    "transcription": "Пэк"
+  },
+  {
+    "id": "num-12",
+    "theme": "numbers",
+    "korean": "천",
+    "translation": "Тысяча",
+    "transcription": "Чхон"
+  },
+  {
+    "id": "food-1",
+    "theme": "food",
+    "korean": "밥",
+    "translation": "Рис / Еда",
+    "transcription": "Пап"
+  },
+  {
+    "id": "food-2",
+    "theme": "food",
+    "korean": "물",
+    "translation": "Вода",
+    "transcription": "Муль"
+  },
+  {
+    "id": "food-3",
+    "theme": "food",
+    "korean": "김치",
+    "translation": "Кимчи",
+    "transcription": "Кимчхи"
+  },
+  {
+    "id": "food-4",
+    "theme": "food",
+    "korean": "불고기",
+    "translation": "Пульгоги",
+    "transcription": "Пульгоги"
+  },
+  {
+    "id": "food-5",
+    "theme": "food",
+    "korean": "국",
+    "translation": "Суп",
+    "transcription": "Кук"
+  },
+  {
+    "id": "food-6",
+    "theme": "food",
+    "korean": "빵",
+    "translation": "Хлеб",
+    "transcription": "Ппан"
+  },
+  {
+    "id": "food-7",
+    "theme": "food",
+    "korean": "과일",
+    "translation": "Фрукты",
+    "transcription": "Кваиль"
+  },
+  {
+    "id": "food-8",
+    "theme": "food",
+    "korean": "사과",
+    "translation": "Яблоко",
+    "transcription": "Сагва"
+  },
+  {
+    "id": "food-9",
+    "theme": "food",
+    "korean": "우유",
+    "translation": "Молоко",
+    "transcription": "Ую"
+  },
+  {
+    "id": "food-10",
+    "theme": "food",
+    "korean": "커피",
+    "translation": "Кофе",
+    "transcription": "Кхопхи"
+  },
+  {
+    "id": "food-11",
+    "theme": "food",
+    "korean": "차",
+    "translation": "Чай",
+    "transcription": "Чха"
+  },
+  {
+    "id": "food-12",
+    "theme": "food",
+    "korean": "맥주",
+    "translation": "Пиво",
+    "transcription": "Мэкчу"
+  },
+  {
+    "id": "verb-1",
+    "theme": "verbs",
+    "korean": "가다",
+    "translation": "Идти",
+    "transcription": "Када"
+  },
+  {
+    "id": "verb-2",
+    "theme": "verbs",
+    "korean": "오다",
+    "translation": "Приходить",
+    "transcription": "Ода"
+  },
+  {
+    "id": "verb-3",
+    "theme": "verbs",
+    "korean": "먹다",
+    "translation": "Есть (принимать пищу)",
+    "transcription": "Мокта"
+  },
+  {
+    "id": "verb-4",
+    "theme": "verbs",
+    "korean": "마시다",
+    "translation": "Пить",
+    "transcription": "Масида"
+  },
+  {
+    "id": "verb-5",
+    "theme": "verbs",
+    "korean": "보다",
+    "translation": "Смотреть / Видеть",
+    "transcription": "Пода"
+  },
+  {
+    "id": "verb-6",
+    "theme": "verbs",
+    "korean": "듣다",
+    "translation": "Слушать",
+    "transcription": "Тытта"
+  },
+  {
+    "id": "verb-7",
+    "theme": "verbs",
+    "korean": "읽다",
+    "translation": "Читать",
+    "transcription": "Икта"
+  },
+  {
+    "id": "verb-8",
+    "theme": "verbs",
+    "korean": "쓰다",
+    "translation": "Писать",
+    "transcription": "Ссыда"
+  },
+  {
+    "id": "verb-9",
+    "theme": "verbs",
+    "korean": "자다",
+    "translation": "Спать",
+    "transcription": "Чада"
+  },
+  {
+    "id": "verb-10",
+    "theme": "verbs",
+    "korean": "공부하다",
+    "translation": "Учиться",
+    "transcription": "Конбухада"
+  },
+  {
+    "id": "adj-1",
+    "theme": "adjectives",
+    "korean": "좋다",
+    "translation": "Хороший",
+    "transcription": "Чхотха"
+  },
+  {
+    "id": "adj-2",
+    "theme": "adjectives",
+    "korean": "나쁘다",
+    "translation": "Плохой",
+    "transcription": "Наппыда"
+  },
+  {
+    "id": "adj-3",
+    "theme": "adjectives",
+    "korean": "크다",
+    "translation": "Большой",
+    "transcription": "Кхыда"
+  },
+  {
+    "id": "adj-4",
+    "theme": "adjectives",
+    "korean": "작다",
+    "translation": "Маленький",
+    "transcription": "Чакта"
+  },
+  {
+    "id": "adj-5",
+    "theme": "adjectives",
+    "korean": "빠르다",
+    "translation": "Быстрый",
+    "transcription": "Ппарыда"
+  },
+  {
+    "id": "adj-6",
+    "theme": "adjectives",
+    "korean": "느리다",
+    "translation": "Медленный",
+    "transcription": "Нырида"
+  },
+  {
+    "id": "adj-7",
+    "theme": "adjectives",
+    "korean": "예쁘다",
+    "translation": "Красивый",
+    "transcription": "Еппыда"
+  },
+  {
+    "id": "adj-8",
+    "theme": "adjectives",
+    "korean": "어렵다",
+    "translation": "Сложный",
+    "transcription": "Орёпта"
+  },
+  {
+    "id": "family-1",
+    "theme": "family",
+    "korean": "가족",
+    "translation": "Семья",
+    "transcription": "Каджок"
+  },
+  {
+    "id": "family-2",
+    "theme": "family",
+    "korean": "사람",
+    "translation": "Человек",
+    "transcription": "Сарам"
+  },
+  {
+    "id": "family-3",
+    "theme": "family",
+    "korean": "어머니",
+    "translation": "Мама",
+    "transcription": "Омони"
+  },
+  {
+    "id": "family-4",
+    "theme": "family",
+    "korean": "아버지",
+    "translation": "Папа",
+    "transcription": "Абоджи"
+  },
+  {
+    "id": "family-5",
+    "theme": "family",
+    "korean": "형",
+    "translation": "Старший брат (для мужчины)",
+    "transcription": "Хён"
+  },
+  {
+    "id": "family-6",
+    "theme": "family",
+    "korean": "누나",
+    "translation": "Старшая сестра (для мужчины)",
+    "transcription": "Нуна"
+  },
+  {
+    "id": "family-7",
+    "theme": "family",
+    "korean": "친구",
+    "translation": "Друг",
+    "transcription": "Чхингу"
+  },
+  {
+    "id": "family-8",
+    "theme": "family",
+    "korean": "아이",
+    "translation": "Ребенок",
+    "transcription": "Аи"
+  },
+  {
+    "id": "time-1",
+    "theme": "time",
+    "korean": "오늘",
+    "translation": "Сегодня",
+    "transcription": "Оныль"
+  },
+  {
+    "id": "time-2",
+    "theme": "time",
+    "korean": "내일",
+    "translation": "Завтра",
+    "transcription": "Нэиль"
+  },
+  {
+    "id": "time-3",
+    "theme": "time",
+    "korean": "어제",
+    "translation": "Вчера",
+    "transcription": "Оджэ"
+  },
+  {
+    "id": "time-4",
+    "theme": "time",
+    "korean": "아침",
+    "translation": "Утро",
+    "transcription": "Ачхим"
+  },
+  {
+    "id": "time-5",
+    "theme": "time",
+    "korean": "점심",
+    "translation": "Обеденное время",
+    "transcription": "Чомсим"
+  },
+  {
+    "id": "time-6",
+    "theme": "time",
+    "korean": "저녁",
+    "translation": "Вечер",
+    "transcription": "Чонёк"
+  },
+  {
+    "id": "time-7",
+    "theme": "time",
+    "korean": "월요일",
+    "translation": "Понедельник",
+    "transcription": "Ворёиль"
+  },
+  {
+    "id": "time-8",
+    "theme": "time",
+    "korean": "화요일",
+    "translation": "Вторник",
+    "transcription": "Хваёиль"
+  },
+  {
+    "id": "time-9",
+    "theme": "time",
+    "korean": "수요일",
+    "translation": "Среда",
+    "transcription": "Суёиль"
+  },
+  {
+    "id": "time-10",
+    "theme": "time",
+    "korean": "목요일",
+    "translation": "Четверг",
+    "transcription": "Могёиль"
+  }
+]

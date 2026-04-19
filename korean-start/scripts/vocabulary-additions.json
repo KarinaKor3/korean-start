@@ -1,0 +1,4258 @@
+[
+  {
+    "id": "adj-9",
+    "theme": "adjectives",
+    "korean": "높다",
+    "translation": "высокий",
+    "transcription": "Нопта"
+  },
+  {
+    "id": "adj-10",
+    "theme": "adjectives",
+    "korean": "낮다",
+    "translation": "низкий",
+    "transcription": "Натта"
+  },
+  {
+    "id": "adj-11",
+    "theme": "adjectives",
+    "korean": "넓다",
+    "translation": "широкий",
+    "transcription": "Нŏльта"
+  },
+  {
+    "id": "adj-12",
+    "theme": "adjectives",
+    "korean": "좁다",
+    "translation": "узкий",
+    "transcription": "Чопта"
+  },
+  {
+    "id": "adj-13",
+    "theme": "adjectives",
+    "korean": "깊다",
+    "translation": "глубокий",
+    "transcription": "Кипта"
+  },
+  {
+    "id": "adj-14",
+    "theme": "adjectives",
+    "korean": "얕다",
+    "translation": "мелкий",
+    "transcription": "Ятта"
+  },
+  {
+    "id": "adj-15",
+    "theme": "adjectives",
+    "korean": "무겁다",
+    "translation": "тяжёлый",
+    "transcription": "Мукŏпта"
+  },
+  {
+    "id": "adj-16",
+    "theme": "adjectives",
+    "korean": "가볍다",
+    "translation": "лёгкий",
+    "transcription": "Капьŏпта"
+  },
+  {
+    "id": "adj-17",
+    "theme": "adjectives",
+    "korean": "따뜻하다",
+    "translation": "тёплый",
+    "transcription": "Ттаттŭтхада"
+  },
+  {
+    "id": "adj-18",
+    "theme": "adjectives",
+    "korean": "차갑다",
+    "translation": "холодный",
+    "transcription": "Чхагамта"
+  },
+  {
+    "id": "adj-19",
+    "theme": "adjectives",
+    "korean": "시원하다",
+    "translation": "прохладный",
+    "transcription": "Сивонхада"
+  },
+  {
+    "id": "adj-20",
+    "theme": "adjectives",
+    "korean": "뜨겁다",
+    "translation": "горячий",
+    "transcription": "Ттŭгŏпта"
+  },
+  {
+    "id": "adj-21",
+    "theme": "adjectives",
+    "korean": "달다",
+    "translation": "сладкий",
+    "transcription": "Тальта"
+  },
+  {
+    "id": "adj-22",
+    "theme": "adjectives",
+    "korean": "쓰다",
+    "translation": "горький",
+    "transcription": "Сыда"
+  },
+  {
+    "id": "adj-23",
+    "theme": "adjectives",
+    "korean": "짜다",
+    "translation": "солёный",
+    "transcription": "Ччата"
+  },
+  {
+    "id": "adj-24",
+    "theme": "adjectives",
+    "korean": "싱겁다",
+    "translation": "пресный",
+    "transcription": "Сингŏпта"
+  },
+  {
+    "id": "adj-25",
+    "theme": "adjectives",
+    "korean": "맵다",
+    "translation": "острый",
+    "transcription": "Мэпта"
+  },
+  {
+    "id": "adj-26",
+    "theme": "adjectives",
+    "korean": "부드럽다",
+    "translation": "мягкий",
+    "transcription": "Пудыŏпта"
+  },
+  {
+    "id": "adj-27",
+    "theme": "adjectives",
+    "korean": "딱딱하다",
+    "translation": "твёрдый",
+    "transcription": "Ттакттакхада"
+  },
+  {
+    "id": "adj-28",
+    "theme": "adjectives",
+    "korean": "매끄럽다",
+    "translation": "гладкий",
+    "transcription": "Мэккырапта"
+  },
+  {
+    "id": "adj-29",
+    "theme": "adjectives",
+    "korean": "거칠다",
+    "translation": "шероховатый",
+    "transcription": "Кŏчхильта"
+  },
+  {
+    "id": "adj-30",
+    "theme": "adjectives",
+    "korean": "깨끗하다",
+    "translation": "чистый",
+    "transcription": "Ккэккытхада"
+  },
+  {
+    "id": "adj-31",
+    "theme": "adjectives",
+    "korean": "더럽다",
+    "translation": "грязный",
+    "transcription": "Тŏрŏпта"
+  },
+  {
+    "id": "adj-32",
+    "theme": "adjectives",
+    "korean": "밝다",
+    "translation": "светлый",
+    "transcription": "Пальта"
+  },
+  {
+    "id": "adj-33",
+    "theme": "adjectives",
+    "korean": "어둡다",
+    "translation": "тёмный",
+    "transcription": "Одупта"
+  },
+  {
+    "id": "adj-34",
+    "theme": "adjectives",
+    "korean": "화려하다",
+    "translation": "яркий",
+    "transcription": "Хварёхада"
+  },
+  {
+    "id": "adj-35",
+    "theme": "adjectives",
+    "korean": "단순하다",
+    "translation": "простой",
+    "transcription": "Тансунхада"
+  },
+  {
+    "id": "adj-36",
+    "theme": "adjectives",
+    "korean": "복잡하다",
+    "translation": "сложный",
+    "transcription": "Покчапхада"
+  },
+  {
+    "id": "adj-37",
+    "theme": "adjectives",
+    "korean": "편하다",
+    "translation": "удобный",
+    "transcription": "Пхёнхада"
+  },
+  {
+    "id": "adj-38",
+    "theme": "adjectives",
+    "korean": "불편하다",
+    "translation": "неудобный",
+    "transcription": "Пульпхёнхада"
+  },
+  {
+    "id": "adj-39",
+    "theme": "adjectives",
+    "korean": "안전하다",
+    "translation": "безопасный",
+    "transcription": "Анджŏнхада"
+  },
+  {
+    "id": "adj-40",
+    "theme": "adjectives",
+    "korean": "위험하다",
+    "translation": "опасный",
+    "transcription": "Вихŏмхада"
+  },
+  {
+    "id": "adj-41",
+    "theme": "adjectives",
+    "korean": "건강하다",
+    "translation": "здоровый",
+    "transcription": "Кŏнганхада"
+  },
+  {
+    "id": "adj-42",
+    "theme": "adjectives",
+    "korean": "아프다",
+    "translation": "больной",
+    "transcription": "Апхыда"
+  },
+  {
+    "id": "adj-43",
+    "theme": "adjectives",
+    "korean": "행복하다",
+    "translation": "счастливый",
+    "transcription": "Хэнбоккхада"
+  },
+  {
+    "id": "adj-44",
+    "theme": "adjectives",
+    "korean": "슬프다",
+    "translation": "печальный",
+    "transcription": "Сыльпхыда"
+  },
+  {
+    "id": "adj-45",
+    "theme": "adjectives",
+    "korean": "외롭다",
+    "translation": "одинокий",
+    "transcription": "Вэропта"
+  },
+  {
+    "id": "adj-46",
+    "theme": "adjectives",
+    "korean": "시끄럽다",
+    "translation": "шумный",
+    "transcription": "Сиккырапта"
+  },
+  {
+    "id": "adj-47",
+    "theme": "adjectives",
+    "korean": "조용하다",
+    "translation": "тихий",
+    "transcription": "Чойŏнхада"
+  },
+  {
+    "id": "adj-48",
+    "theme": "adjectives",
+    "korean": "재미있다",
+    "translation": "интересный",
+    "transcription": "Чэмиитта"
+  },
+  {
+    "id": "adj-49",
+    "theme": "adjectives",
+    "korean": "지루하다",
+    "translation": "скучный",
+    "transcription": "Чирухада"
+  },
+  {
+    "id": "adj-50",
+    "theme": "adjectives",
+    "korean": "유명하다",
+    "translation": "известный",
+    "transcription": "Юмёнхада"
+  },
+  {
+    "id": "adj-51",
+    "theme": "adjectives",
+    "korean": "친절하다",
+    "translation": "добрый",
+    "transcription": "Чхинджŏльхада"
+  },
+  {
+    "id": "adj-52",
+    "theme": "adjectives",
+    "korean": "냉정하다",
+    "translation": "холодный (о характере)",
+    "transcription": "Нэнджŏнхада"
+  },
+  {
+    "id": "adj-53",
+    "theme": "adjectives",
+    "korean": "성실하다",
+    "translation": "добросовестный",
+    "transcription": "Сŏнгсильхада"
+  },
+  {
+    "id": "adj-54",
+    "theme": "adjectives",
+    "korean": "게으르다",
+    "translation": "ленивый",
+    "transcription": "Кэырада"
+  },
+  {
+    "id": "adj-55",
+    "theme": "adjectives",
+    "korean": "부지런하다",
+    "translation": "старательный",
+    "transcription": "Пуджирŏнхада"
+  },
+  {
+    "id": "adj-56",
+    "theme": "adjectives",
+    "korean": "용감하다",
+    "translation": "храбрый",
+    "transcription": "Йŏнгамхада"
+  },
+  {
+    "id": "adj-57",
+    "theme": "adjectives",
+    "korean": "착하다",
+    "translation": "добрый (нрав)",
+    "transcription": "Чхаккхада"
+  },
+  {
+    "id": "adj-58",
+    "theme": "adjectives",
+    "korean": "정직하다",
+    "translation": "честный",
+    "transcription": "Чŏнчикхада"
+  },
+  {
+    "id": "adj-59",
+    "theme": "adjectives",
+    "korean": "솔직하다",
+    "translation": "прямой",
+    "transcription": "Сольчикхада"
+  },
+  {
+    "id": "adj-60",
+    "theme": "adjectives",
+    "korean": "활발하다",
+    "translation": "активный",
+    "transcription": "Хвальбальхада"
+  },
+  {
+    "id": "adj-61",
+    "theme": "adjectives",
+    "korean": "바쁘다",
+    "translation": "занятой",
+    "transcription": "Паппыда"
+  },
+  {
+    "id": "adj-62",
+    "theme": "adjectives",
+    "korean": "한가하다",
+    "translation": "свободный (о времени)",
+    "transcription": "Хангахада"
+  },
+  {
+    "id": "adj-63",
+    "theme": "adjectives",
+    "korean": "재빠르다",
+    "translation": "проворный",
+    "transcription": "Чэппарыда"
+  },
+  {
+    "id": "adj-64",
+    "theme": "adjectives",
+    "korean": "서투르다",
+    "translation": "неуклюжий",
+    "transcription": "Сŏтхудыда"
+  },
+  {
+    "id": "adj-65",
+    "theme": "adjectives",
+    "korean": "부끄럽다",
+    "translation": "стыдливый",
+    "transcription": "Пуккырапта"
+  },
+  {
+    "id": "adj-66",
+    "theme": "adjectives",
+    "korean": "당황하다",
+    "translation": "смущённый",
+    "transcription": "Танхванхада"
+  },
+  {
+    "id": "adj-67",
+    "theme": "adjectives",
+    "korean": "당연하다",
+    "translation": "естественный",
+    "transcription": "Танъёнхада"
+  },
+  {
+    "id": "adj-68",
+    "theme": "adjectives",
+    "korean": "이상하다",
+    "translation": "странный",
+    "transcription": "Исанхада"
+  },
+  {
+    "id": "adj-69",
+    "theme": "adjectives",
+    "korean": "특별하다",
+    "translation": "особенный",
+    "transcription": "Тхукппёльхада"
+  },
+  {
+    "id": "adj-70",
+    "theme": "adjectives",
+    "korean": "일반적이다",
+    "translation": "обычный",
+    "transcription": "Ильбанджŏгиида"
+  },
+  {
+    "id": "adj-71",
+    "theme": "adjectives",
+    "korean": "낡다",
+    "translation": "ветхий",
+    "transcription": "Напта"
+  },
+  {
+    "id": "adj-72",
+    "theme": "adjectives",
+    "korean": "새롭다",
+    "translation": "новый",
+    "transcription": "Сэропта"
+  },
+  {
+    "id": "adj-73",
+    "theme": "adjectives",
+    "korean": "젊다",
+    "translation": "молодой",
+    "transcription": "Чŏльмта"
+  },
+  {
+    "id": "adj-74",
+    "theme": "adjectives",
+    "korean": "늙다",
+    "translation": "старый",
+    "transcription": "Ныгта"
+  },
+  {
+    "id": "adj-75",
+    "theme": "adjectives",
+    "korean": "길다",
+    "translation": "длинный",
+    "transcription": "Кильта"
+  },
+  {
+    "id": "adj-76",
+    "theme": "adjectives",
+    "korean": "짧다",
+    "translation": "короткий",
+    "transcription": "Ччалта"
+  },
+  {
+    "id": "adj-77",
+    "theme": "adjectives",
+    "korean": "두껍다",
+    "translation": "толстый",
+    "transcription": "Туккŏпта"
+  },
+  {
+    "id": "adj-78",
+    "theme": "adjectives",
+    "korean": "얇다",
+    "translation": "тонкий",
+    "transcription": "Яльта"
+  },
+  {
+    "id": "adj-79",
+    "theme": "adjectives",
+    "korean": "가깝다",
+    "translation": "близкий",
+    "transcription": "Каккпта"
+  },
+  {
+    "id": "adj-80",
+    "theme": "adjectives",
+    "korean": "멀다",
+    "translation": "далёкий",
+    "transcription": "Мŏльта"
+  },
+  {
+    "id": "adj-81",
+    "theme": "adjectives",
+    "korean": "쉽다",
+    "translation": "лёгкий (простой)",
+    "transcription": "Свипта"
+  },
+  {
+    "id": "adj-82",
+    "theme": "adjectives",
+    "korean": "재미없다",
+    "translation": "неинтересный",
+    "transcription": "Чэмиŏпта"
+  },
+  {
+    "id": "adj-83",
+    "theme": "adjectives",
+    "korean": "맛있다",
+    "translation": "вкусный",
+    "transcription": "Маситта"
+  },
+  {
+    "id": "adj-84",
+    "theme": "adjectives",
+    "korean": "맛없다",
+    "translation": "невкусный",
+    "transcription": "Мадŏпта"
+  },
+  {
+    "id": "adj-85",
+    "theme": "adjectives",
+    "korean": "달콤하다",
+    "translation": "сладковатый",
+    "transcription": "Талкомхада"
+  },
+  {
+    "id": "adj-86",
+    "theme": "adjectives",
+    "korean": "시다",
+    "translation": "кислый",
+    "transcription": "Сида"
+  },
+  {
+    "id": "adj-87",
+    "theme": "adjectives",
+    "korean": "덥다",
+    "translation": "жаркий (о погоде)",
+    "transcription": "Тŏпта"
+  },
+  {
+    "id": "adj-88",
+    "theme": "adjectives",
+    "korean": "춥다",
+    "translation": "холодный (о погоде)",
+    "transcription": "Чупта"
+  },
+  {
+    "id": "adj-89",
+    "theme": "adjectives",
+    "korean": "습하다",
+    "translation": "влажный",
+    "transcription": "Сŭпхада"
+  },
+  {
+    "id": "adj-90",
+    "theme": "adjectives",
+    "korean": "넉넉하다",
+    "translation": "достаточный",
+    "transcription": "Нŏннокхада"
+  },
+  {
+    "id": "adj-91",
+    "theme": "adjectives",
+    "korean": "부족하다",
+    "translation": "недостаточный",
+    "transcription": "Пуджокхада"
+  },
+  {
+    "id": "adj-92",
+    "theme": "adjectives",
+    "korean": "가득하다",
+    "translation": "полный",
+    "transcription": "Кадŭкхада"
+  },
+  {
+    "id": "adj-93",
+    "theme": "adjectives",
+    "korean": "비다",
+    "translation": "пустой",
+    "transcription": "Пида"
+  },
+  {
+    "id": "adj-94",
+    "theme": "adjectives",
+    "korean": "같다",
+    "translation": "одинаковый",
+    "transcription": "Катта"
+  },
+  {
+    "id": "adj-95",
+    "theme": "adjectives",
+    "korean": "다르다",
+    "translation": "другой",
+    "transcription": "Дарŭда"
+  },
+  {
+    "id": "adj-96",
+    "theme": "adjectives",
+    "korean": "흥미롭다",
+    "translation": "любопытный",
+    "transcription": "Хынмиропта"
+  },
+  {
+    "id": "adj-97",
+    "theme": "adjectives",
+    "korean": "부담스럽다",
+    "translation": "тягостный",
+    "transcription": "Пудамсŭропта"
+  },
+  {
+    "id": "adj-98",
+    "theme": "adjectives",
+    "korean": "지긋지긋하다",
+    "translation": "надоевший",
+    "transcription": "Чигытчигытхада"
+  },
+  {
+    "id": "adj-99",
+    "theme": "adjectives",
+    "korean": "든든하다",
+    "translation": "надёжный",
+    "transcription": "Тындынхада"
+  },
+  {
+    "id": "adj-100",
+    "theme": "adjectives",
+    "korean": "허술하다",
+    "translation": "небрежный",
+    "transcription": "Хŏсульхада"
+  },
+  {
+    "id": "adj-101",
+    "theme": "adjectives",
+    "korean": "뾰족하다",
+    "translation": "заострённый",
+    "transcription": "Ппёджокхада"
+  },
+  {
+    "id": "adj-102",
+    "theme": "adjectives",
+    "korean": "둥글다",
+    "translation": "круглый",
+    "transcription": "Тунгŭльда"
+  },
+  {
+    "id": "adj-103",
+    "theme": "adjectives",
+    "korean": "평평하다",
+    "translation": "ровный",
+    "transcription": "Пхёнпхёнхада"
+  },
+  {
+    "id": "adj-104",
+    "theme": "adjectives",
+    "korean": "맑다",
+    "translation": "ясный",
+    "transcription": "Мальта"
+  },
+  {
+    "id": "adj-105",
+    "theme": "adjectives",
+    "korean": "흐리다",
+    "translation": "пасмурный",
+    "transcription": "Хырида"
+  },
+  {
+    "id": "adj-106",
+    "theme": "adjectives",
+    "korean": "풍부하다",
+    "translation": "богатый",
+    "transcription": "Пхунбухада"
+  },
+  {
+    "id": "adj-107",
+    "theme": "adjectives",
+    "korean": "가난하다",
+    "translation": "бедный",
+    "transcription": "Кананхада"
+  },
+  {
+    "id": "adj-108",
+    "theme": "adjectives",
+    "korean": "부유하다",
+    "translation": "состоятельный",
+    "transcription": "Пуюхада"
+  },
+  {
+    "id": "adj-109",
+    "theme": "adjectives",
+    "korean": "수줍다",
+    "translation": "застенчивый",
+    "transcription": "Сучжупта"
+  },
+  {
+    "id": "adj-110",
+    "theme": "adjectives",
+    "korean": "당당하다",
+    "translation": "уверенный",
+    "transcription": "Тангтанхада"
+  },
+  {
+    "id": "adj-111",
+    "theme": "adjectives",
+    "korean": "소심하다",
+    "translation": "робкий",
+    "transcription": "Сосимхада"
+  },
+  {
+    "id": "adj-112",
+    "theme": "adjectives",
+    "korean": "야무지다",
+    "translation": "расторопный",
+    "transcription": "Ямуджида"
+  },
+  {
+    "id": "adj-113",
+    "theme": "adjectives",
+    "korean": "성급하다",
+    "translation": "торопливый",
+    "transcription": "Сŏнгŭпхада"
+  },
+  {
+    "id": "adj-114",
+    "theme": "adjectives",
+    "korean": "차분하다",
+    "translation": "сдержанный",
+    "transcription": "Чхабунхада"
+  },
+  {
+    "id": "adj-115",
+    "theme": "adjectives",
+    "korean": "겸손하다",
+    "translation": "скромный",
+    "transcription": "Кёмсонхада"
+  },
+  {
+    "id": "adj-116",
+    "theme": "adjectives",
+    "korean": "따분하다",
+    "translation": "скучноватый",
+    "transcription": "Ттамбунхада"
+  },
+  {
+    "id": "adj-117",
+    "theme": "adjectives",
+    "korean": "신기하다",
+    "translation": "удивительный",
+    "transcription": "Синкихада"
+  },
+  {
+    "id": "adj-118",
+    "theme": "adjectives",
+    "korean": "짜증나다",
+    "translation": "раздражающий",
+    "transcription": "Чачжŭннада"
+  },
+  {
+    "id": "adj-119",
+    "theme": "adjectives",
+    "korean": "편안하다",
+    "translation": "спокойный",
+    "transcription": "Пхёнанхада"
+  },
+  {
+    "id": "adj-120",
+    "theme": "adjectives",
+    "korean": "불안하다",
+    "translation": "тревожный",
+    "transcription": "Пуранхада"
+  },
+  {
+    "id": "family-9",
+    "theme": "family",
+    "korean": "할머니",
+    "translation": "бабушка",
+    "transcription": "Хальмони"
+  },
+  {
+    "id": "family-10",
+    "theme": "family",
+    "korean": "할아버지",
+    "translation": "дедушка",
+    "transcription": "Харабоджи"
+  },
+  {
+    "id": "family-11",
+    "theme": "family",
+    "korean": "할머니 (со стороны отца)",
+    "translation": "бабушка (по отцу)",
+    "transcription": "Чхонъэн хальмони"
+  },
+  {
+    "id": "family-12",
+    "theme": "family",
+    "korean": "할아버지 (со стороны отца)",
+    "translation": "дедушка (по отцу)",
+    "transcription": "Чхонъэн харабоджи"
+  },
+  {
+    "id": "family-13",
+    "theme": "family",
+    "korean": "외할머니",
+    "translation": "бабушка (по матери)",
+    "transcription": "Вэхальмони"
+  },
+  {
+    "id": "family-14",
+    "theme": "family",
+    "korean": "외할아버지",
+    "translation": "дедушка (по матери)",
+    "transcription": "Вэхарабоджи"
+  },
+  {
+    "id": "family-15",
+    "theme": "family",
+    "korean": "부모",
+    "translation": "родители",
+    "transcription": "Пумо"
+  },
+  {
+    "id": "family-16",
+    "theme": "family",
+    "korean": "어머님",
+    "translation": "мама (вежл.)",
+    "transcription": "Омŏним"
+  },
+  {
+    "id": "family-17",
+    "theme": "family",
+    "korean": "아버님",
+    "translation": "папа (вежл.)",
+    "transcription": "Абŏним"
+  },
+  {
+    "id": "family-18",
+    "theme": "family",
+    "korean": "누이",
+    "translation": "сестра (для женщины)",
+    "transcription": "Нуи"
+  },
+  {
+    "id": "family-19",
+    "theme": "family",
+    "korean": "오빠",
+    "translation": "старший брат (для женщины)",
+    "transcription": "Оппа"
+  },
+  {
+    "id": "family-20",
+    "theme": "family",
+    "korean": "언니",
+    "translation": "старшая сестра (для женщины)",
+    "transcription": "Онни"
+  },
+  {
+    "id": "family-21",
+    "theme": "family",
+    "korean": "동생",
+    "translation": "младший брат или сестра",
+    "transcription": "Тонсэн"
+  },
+  {
+    "id": "family-22",
+    "theme": "family",
+    "korean": "남동생",
+    "translation": "младший брат",
+    "transcription": "Намдонсэн"
+  },
+  {
+    "id": "family-23",
+    "theme": "family",
+    "korean": "여동생",
+    "translation": "младшая сестра",
+    "transcription": "Йŏдонсэн"
+  },
+  {
+    "id": "family-24",
+    "theme": "family",
+    "korean": "삼촌",
+    "translation": "дядя",
+    "transcription": "Самчхон"
+  },
+  {
+    "id": "family-25",
+    "theme": "family",
+    "korean": "고모",
+    "translation": "тётя (по отцу)",
+    "transcription": "Комо"
+  },
+  {
+    "id": "family-26",
+    "theme": "family",
+    "korean": "이모",
+    "translation": "тётя (по матери)",
+    "transcription": "Имо"
+  },
+  {
+    "id": "family-27",
+    "theme": "family",
+    "korean": "사촌",
+    "translation": "двоюродный брат/сестра",
+    "transcription": "Сачхон"
+  },
+  {
+    "id": "family-28",
+    "theme": "family",
+    "korean": "조카",
+    "translation": "племянник/племянница",
+    "transcription": "Чока"
+  },
+  {
+    "id": "family-29",
+    "theme": "family",
+    "korean": "손자",
+    "translation": "внук",
+    "transcription": "Сонджа"
+  },
+  {
+    "id": "family-30",
+    "theme": "family",
+    "korean": "손녀",
+    "translation": "внучка",
+    "transcription": "Соннё"
+  },
+  {
+    "id": "family-31",
+    "theme": "family",
+    "korean": "며느리",
+    "translation": "невестка (жена сына)",
+    "transcription": "Мёнŭри"
+  },
+  {
+    "id": "family-32",
+    "theme": "family",
+    "korean": "사위",
+    "translation": "зять",
+    "transcription": "Сави"
+  },
+  {
+    "id": "family-33",
+    "theme": "family",
+    "korean": "시아버지",
+    "translation": "свёкор",
+    "transcription": "Сиабоджи"
+  },
+  {
+    "id": "family-34",
+    "theme": "family",
+    "korean": "시어머니",
+    "translation": "свекровь",
+    "transcription": "Сиомони"
+  },
+  {
+    "id": "family-35",
+    "theme": "family",
+    "korean": "장인",
+    "translation": "тесть",
+    "transcription": "Чанин"
+  },
+  {
+    "id": "family-36",
+    "theme": "family",
+    "korean": "장모",
+    "translation": "тёща",
+    "transcription": "Чанмо"
+  },
+  {
+    "id": "family-37",
+    "theme": "family",
+    "korean": "배우자",
+    "translation": "супруг/супруга",
+    "transcription": "Пэуджа"
+  },
+  {
+    "id": "family-38",
+    "theme": "family",
+    "korean": "남편",
+    "translation": "муж",
+    "transcription": "Нампхён"
+  },
+  {
+    "id": "family-39",
+    "theme": "family",
+    "korean": "아내",
+    "translation": "жена",
+    "transcription": "Анэ"
+  },
+  {
+    "id": "family-40",
+    "theme": "family",
+    "korean": "애인",
+    "translation": "возлюбленный/ая",
+    "transcription": "Эин"
+  },
+  {
+    "id": "family-41",
+    "theme": "family",
+    "korean": "연인",
+    "translation": "влюблённые",
+    "transcription": "Йŏнин"
+  },
+  {
+    "id": "family-42",
+    "theme": "family",
+    "korean": "이웃",
+    "translation": "сосед",
+    "transcription": "Иут"
+  },
+  {
+    "id": "family-43",
+    "theme": "family",
+    "korean": "동네",
+    "translation": "район / деревня",
+    "transcription": "Тоннэ"
+  },
+  {
+    "id": "family-44",
+    "theme": "family",
+    "korean": "고향",
+    "translation": "родина",
+    "transcription": "Кохян"
+  },
+  {
+    "id": "family-45",
+    "theme": "family",
+    "korean": "외국인",
+    "translation": "иностранец",
+    "transcription": "Вэгукин"
+  },
+  {
+    "id": "family-46",
+    "theme": "family",
+    "korean": "한국인",
+    "translation": "кореец",
+    "transcription": "Хангукин"
+  },
+  {
+    "id": "family-47",
+    "theme": "family",
+    "korean": "선생님",
+    "translation": "учитель",
+    "transcription": "Сонсэнним"
+  },
+  {
+    "id": "family-48",
+    "theme": "family",
+    "korean": "학생",
+    "translation": "ученик",
+    "transcription": "Хакссэн"
+  },
+  {
+    "id": "family-49",
+    "theme": "family",
+    "korean": "직원",
+    "translation": "сотрудник",
+    "transcription": "Чигвон"
+  },
+  {
+    "id": "family-50",
+    "theme": "family",
+    "korean": "손님",
+    "translation": "гость / клиент",
+    "transcription": "Сонним"
+  },
+  {
+    "id": "family-51",
+    "theme": "family",
+    "korean": "주인",
+    "translation": "хозяин",
+    "transcription": "Чуин"
+  },
+  {
+    "id": "family-52",
+    "theme": "family",
+    "korean": "부인",
+    "translation": "хозяйка",
+    "transcription": "Пуин"
+  },
+  {
+    "id": "family-53",
+    "theme": "family",
+    "korean": "아기",
+    "translation": "младенец",
+    "transcription": "Аги"
+  },
+  {
+    "id": "family-54",
+    "theme": "family",
+    "korean": "청소년",
+    "translation": "подросток",
+    "transcription": "Чхонсоньŏн"
+  },
+  {
+    "id": "family-55",
+    "theme": "family",
+    "korean": "청년",
+    "translation": "молодой человек",
+    "transcription": "Чхонньŏн"
+  },
+  {
+    "id": "family-56",
+    "theme": "family",
+    "korean": "중년",
+    "translation": "средних лет",
+    "transcription": "Чунньŏн"
+  },
+  {
+    "id": "family-57",
+    "theme": "family",
+    "korean": "노인",
+    "translation": "пожилой человек",
+    "transcription": "Ноин"
+  },
+  {
+    "id": "family-58",
+    "theme": "family",
+    "korean": "남자",
+    "translation": "мужчина",
+    "transcription": "Намджа"
+  },
+  {
+    "id": "family-59",
+    "theme": "family",
+    "korean": "여자",
+    "translation": "женщина",
+    "transcription": "Йŏджа"
+  },
+  {
+    "id": "family-60",
+    "theme": "family",
+    "korean": "어른",
+    "translation": "взрослый",
+    "transcription": "Орын"
+  },
+  {
+    "id": "family-61",
+    "theme": "family",
+    "korean": "어린이",
+    "translation": "ребёнок",
+    "transcription": "Орини"
+  },
+  {
+    "id": "family-62",
+    "theme": "family",
+    "korean": "소년",
+    "translation": "мальчик",
+    "transcription": "Соньŏн"
+  },
+  {
+    "id": "family-63",
+    "theme": "family",
+    "korean": "소녀",
+    "translation": "девочка",
+    "transcription": "Сонё"
+  },
+  {
+    "id": "family-64",
+    "theme": "family",
+    "korean": "할아버지와 할머니",
+    "translation": "пожилые супруги",
+    "transcription": "Харабоджи ва хальмони"
+  },
+  {
+    "id": "family-65",
+    "theme": "family",
+    "korean": "부부",
+    "translation": "супружеская пара",
+    "transcription": "Пубу"
+  },
+  {
+    "id": "family-66",
+    "theme": "family",
+    "korean": "커플",
+    "translation": "пара",
+    "transcription": "Кхŏпхыль"
+  },
+  {
+    "id": "family-67",
+    "theme": "family",
+    "korean": "친척",
+    "translation": "родственник",
+    "transcription": "Чхинчхŏк"
+  },
+  {
+    "id": "family-68",
+    "theme": "family",
+    "korean": "조상",
+    "translation": "предок",
+    "transcription": "Чосан"
+  },
+  {
+    "id": "family-69",
+    "theme": "family",
+    "korean": "후손",
+    "translation": "потомок",
+    "transcription": "Хусон"
+  },
+  {
+    "id": "family-70",
+    "theme": "family",
+    "korean": "동료",
+    "translation": "коллега",
+    "transcription": "Тоннё"
+  },
+  {
+    "id": "family-71",
+    "theme": "family",
+    "korean": "상사",
+    "translation": "начальник",
+    "transcription": "Санса"
+  },
+  {
+    "id": "family-72",
+    "theme": "family",
+    "korean": "직장",
+    "translation": "место работы",
+    "transcription": "Чикджан"
+  },
+  {
+    "id": "family-73",
+    "theme": "family",
+    "korean": "윗사람",
+    "translation": "старший (по статусу)",
+    "transcription": "Иссарам"
+  },
+  {
+    "id": "family-74",
+    "theme": "family",
+    "korean": "아랫사람",
+    "translation": "младший / подчинённый",
+    "transcription": "Аратсарам"
+  },
+  {
+    "id": "family-75",
+    "theme": "family",
+    "korean": "동창",
+    "translation": "одноклассник",
+    "transcription": "Тончхан"
+  },
+  {
+    "id": "family-76",
+    "theme": "family",
+    "korean": "단짝",
+    "translation": "лучший друг",
+    "transcription": "Танчжак"
+  },
+  {
+    "id": "family-77",
+    "theme": "family",
+    "korean": "고모부",
+    "translation": "дядя (муж тёти по отцу)",
+    "transcription": "Комобу"
+  },
+  {
+    "id": "family-78",
+    "theme": "family",
+    "korean": "이모부",
+    "translation": "дядя (муж тёти по матери)",
+    "transcription": "Имобу"
+  },
+  {
+    "id": "family-79",
+    "theme": "family",
+    "korean": "장인어른",
+    "translation": "тесть (вежл.)",
+    "transcription": "Чанинŏрым"
+  },
+  {
+    "id": "family-80",
+    "theme": "family",
+    "korean": "시아버님",
+    "translation": "свёкор (вежл.)",
+    "transcription": "Сиабŏним"
+  },
+  {
+    "id": "time-11",
+    "theme": "time",
+    "korean": "금요일",
+    "translation": "пятница",
+    "transcription": "Кŭмёиль"
+  },
+  {
+    "id": "time-12",
+    "theme": "time",
+    "korean": "토요일",
+    "translation": "суббота",
+    "transcription": "Тхоёиль"
+  },
+  {
+    "id": "time-13",
+    "theme": "time",
+    "korean": "일요일",
+    "translation": "воскресенье",
+    "transcription": "Ильёиль"
+  },
+  {
+    "id": "time-14",
+    "theme": "time",
+    "korean": "주말",
+    "translation": "выходные",
+    "transcription": "Чумаль"
+  },
+  {
+    "id": "time-15",
+    "theme": "time",
+    "korean": "평일",
+    "translation": "будни",
+    "transcription": "Пхёниль"
+  },
+  {
+    "id": "time-16",
+    "theme": "time",
+    "korean": "공휴일",
+    "translation": "праздничный день",
+    "transcription": "Конхюиль"
+  },
+  {
+    "id": "time-17",
+    "theme": "time",
+    "korean": "명절",
+    "translation": "праздник (традиционный)",
+    "transcription": "Мёнчŏль"
+  },
+  {
+    "id": "time-18",
+    "theme": "time",
+    "korean": "설날",
+    "translation": "Новый год по лунному календарю",
+    "transcription": "Сŏльналь"
+  },
+  {
+    "id": "time-19",
+    "theme": "time",
+    "korean": "추석",
+    "translation": "Праздник урожая",
+    "transcription": "Чхусŏк"
+  },
+  {
+    "id": "time-20",
+    "theme": "time",
+    "korean": "봄",
+    "translation": "весна",
+    "transcription": "Пом"
+  },
+  {
+    "id": "time-21",
+    "theme": "time",
+    "korean": "여름",
+    "translation": "лето",
+    "transcription": "Йŏрым"
+  },
+  {
+    "id": "time-22",
+    "theme": "time",
+    "korean": "가을",
+    "translation": "осень",
+    "transcription": "Каŭль"
+  },
+  {
+    "id": "time-23",
+    "theme": "time",
+    "korean": "겨울",
+    "translation": "зима",
+    "transcription": "Кйŏуль"
+  },
+  {
+    "id": "time-24",
+    "theme": "time",
+    "korean": "계절",
+    "translation": "время года",
+    "transcription": "Кэчŏль"
+  },
+  {
+    "id": "time-25",
+    "theme": "time",
+    "korean": "1월",
+    "translation": "январь",
+    "transcription": "Ильволь"
+  },
+  {
+    "id": "time-26",
+    "theme": "time",
+    "korean": "2월",
+    "translation": "февраль",
+    "transcription": "Иволь"
+  },
+  {
+    "id": "time-27",
+    "theme": "time",
+    "korean": "3월",
+    "translation": "март",
+    "transcription": "Самволь"
+  },
+  {
+    "id": "time-28",
+    "theme": "time",
+    "korean": "4월",
+    "translation": "апрель",
+    "transcription": "Саволь"
+  },
+  {
+    "id": "time-29",
+    "theme": "time",
+    "korean": "5월",
+    "translation": "май",
+    "transcription": "Оволь"
+  },
+  {
+    "id": "time-30",
+    "theme": "time",
+    "korean": "6월",
+    "translation": "июнь",
+    "transcription": "Юкволь"
+  },
+  {
+    "id": "time-31",
+    "theme": "time",
+    "korean": "7월",
+    "translation": "июль",
+    "transcription": "Чхильволь"
+  },
+  {
+    "id": "time-32",
+    "theme": "time",
+    "korean": "8월",
+    "translation": "август",
+    "transcription": "Пхальволь"
+  },
+  {
+    "id": "time-33",
+    "theme": "time",
+    "korean": "9월",
+    "translation": "сентябрь",
+    "transcription": "Куволь"
+  },
+  {
+    "id": "time-34",
+    "theme": "time",
+    "korean": "10월",
+    "translation": "октябрь",
+    "transcription": "Сиволь"
+  },
+  {
+    "id": "time-35",
+    "theme": "time",
+    "korean": "11월",
+    "translation": "ноябрь",
+    "transcription": "Сибильволь"
+  },
+  {
+    "id": "time-36",
+    "theme": "time",
+    "korean": "12월",
+    "translation": "декабрь",
+    "transcription": "Сибиволь"
+  },
+  {
+    "id": "time-37",
+    "theme": "time",
+    "korean": "새해",
+    "translation": "новый год",
+    "transcription": "Сэхэ"
+  },
+  {
+    "id": "time-38",
+    "theme": "time",
+    "korean": "작년",
+    "translation": "прошлый год",
+    "transcription": "Чанньŏн"
+  },
+  {
+    "id": "time-39",
+    "theme": "time",
+    "korean": "올해",
+    "translation": "этот год",
+    "transcription": "Ольхэ"
+  },
+  {
+    "id": "time-40",
+    "theme": "time",
+    "korean": "내년",
+    "translation": "следующий год",
+    "transcription": "Нэньŏн"
+  },
+  {
+    "id": "time-41",
+    "theme": "time",
+    "korean": "지난달",
+    "translation": "прошлый месяц",
+    "transcription": "Чинандаль"
+  },
+  {
+    "id": "time-42",
+    "theme": "time",
+    "korean": "이번 달",
+    "translation": "этот месяц",
+    "transcription": "Ибŏн даль"
+  },
+  {
+    "id": "time-43",
+    "theme": "time",
+    "korean": "다음 달",
+    "translation": "следующий месяц",
+    "transcription": "Таŭм даль"
+  },
+  {
+    "id": "time-44",
+    "theme": "time",
+    "korean": "지난주",
+    "translation": "прошлая неделя",
+    "transcription": "Чинанчу"
+  },
+  {
+    "id": "time-45",
+    "theme": "time",
+    "korean": "이번 주",
+    "translation": "эта неделя",
+    "transcription": "Ибŏн чу"
+  },
+  {
+    "id": "time-46",
+    "theme": "time",
+    "korean": "다음 주",
+    "translation": "следующая неделя",
+    "transcription": "Таŭм чу"
+  },
+  {
+    "id": "time-47",
+    "theme": "time",
+    "korean": "지난번",
+    "translation": "в прошлый раз",
+    "transcription": "Чинанпŏн"
+  },
+  {
+    "id": "time-48",
+    "theme": "time",
+    "korean": "이번",
+    "translation": "в этот раз",
+    "transcription": "Ибŏн"
+  },
+  {
+    "id": "time-49",
+    "theme": "time",
+    "korean": "다음번",
+    "translation": "в следующий раз",
+    "transcription": "Таŭмпŏн"
+  },
+  {
+    "id": "time-50",
+    "theme": "time",
+    "korean": "지금",
+    "translation": "сейчас",
+    "transcription": "Чигŭм"
+  },
+  {
+    "id": "time-51",
+    "theme": "time",
+    "korean": "방금",
+    "translation": "только что",
+    "transcription": "Пангŭм"
+  },
+  {
+    "id": "time-52",
+    "theme": "time",
+    "korean": "곧",
+    "translation": "скоро",
+    "transcription": "Кот"
+  },
+  {
+    "id": "time-53",
+    "theme": "time",
+    "korean": "잠시",
+    "translation": "некоторое время",
+    "transcription": "Чамси"
+  },
+  {
+    "id": "time-54",
+    "theme": "time",
+    "korean": "오래",
+    "translation": "долго",
+    "transcription": "Орэ"
+  },
+  {
+    "id": "time-55",
+    "theme": "time",
+    "korean": "잠깐",
+    "translation": "мгновение",
+    "transcription": "Чамккан"
+  },
+  {
+    "id": "time-56",
+    "theme": "time",
+    "korean": "언제",
+    "translation": "когда",
+    "transcription": "Онджэ"
+  },
+  {
+    "id": "time-57",
+    "theme": "time",
+    "korean": "몇 시",
+    "translation": "который час",
+    "transcription": "Мёт си"
+  },
+  {
+    "id": "time-58",
+    "theme": "time",
+    "korean": "정오",
+    "translation": "полдень",
+    "transcription": "Чŏнго"
+  },
+  {
+    "id": "time-59",
+    "theme": "time",
+    "korean": "자정",
+    "translation": "полночь",
+    "transcription": "Чаджŏн"
+  },
+  {
+    "id": "time-60",
+    "theme": "time",
+    "korean": "새벽",
+    "translation": "рассвет",
+    "transcription": "Сэбёк"
+  },
+  {
+    "id": "time-61",
+    "theme": "time",
+    "korean": "한낮",
+    "translation": "полдень",
+    "transcription": "Ханнат"
+  },
+  {
+    "id": "time-62",
+    "theme": "time",
+    "korean": "저녁때",
+    "translation": "вечернее время",
+    "transcription": "Чонёкттэ"
+  },
+  {
+    "id": "time-63",
+    "theme": "time",
+    "korean": "밤중",
+    "translation": "середина ночи",
+    "transcription": "Памчун"
+  },
+  {
+    "id": "place-1",
+    "theme": "places",
+    "korean": "학교",
+    "translation": "школа",
+    "transcription": "Хаккё"
+  },
+  {
+    "id": "place-2",
+    "theme": "places",
+    "korean": "병원",
+    "translation": "больница",
+    "transcription": "Пёнвон"
+  },
+  {
+    "id": "place-3",
+    "theme": "places",
+    "korean": "은행",
+    "translation": "банк",
+    "transcription": "Ынхэн"
+  },
+  {
+    "id": "place-4",
+    "theme": "places",
+    "korean": "공원",
+    "translation": "парк",
+    "transcription": "Конвон"
+  },
+  {
+    "id": "place-5",
+    "theme": "places",
+    "korean": "식당",
+    "translation": "ресторан",
+    "transcription": "Сиктан"
+  },
+  {
+    "id": "place-6",
+    "theme": "places",
+    "korean": "카페",
+    "translation": "кафе",
+    "transcription": "Кхапхэ"
+  },
+  {
+    "id": "place-7",
+    "theme": "places",
+    "korean": "집",
+    "translation": "дом",
+    "transcription": "Чип"
+  },
+  {
+    "id": "place-8",
+    "theme": "places",
+    "korean": "회사",
+    "translation": "компания",
+    "transcription": "Хвэса"
+  },
+  {
+    "id": "place-9",
+    "theme": "places",
+    "korean": "시장",
+    "translation": "рынок",
+    "transcription": "Сиджан"
+  },
+  {
+    "id": "place-10",
+    "theme": "places",
+    "korean": "역",
+    "translation": "станция",
+    "transcription": "Йŏк"
+  },
+  {
+    "id": "place-11",
+    "theme": "places",
+    "korean": "정류장",
+    "translation": "остановка",
+    "transcription": "Чŏнгнюджан"
+  },
+  {
+    "id": "place-12",
+    "theme": "places",
+    "korean": "길",
+    "translation": "дорога",
+    "transcription": "Киль"
+  },
+  {
+    "id": "place-13",
+    "theme": "places",
+    "korean": "거리",
+    "translation": "улица",
+    "transcription": "Кŏри"
+  },
+  {
+    "id": "place-14",
+    "theme": "places",
+    "korean": "도서관",
+    "translation": "библиотека",
+    "transcription": "Тосŏгван"
+  },
+  {
+    "id": "place-15",
+    "theme": "places",
+    "korean": "백화점",
+    "translation": "универмаг",
+    "transcription": "Пэкхваджŏм"
+  },
+  {
+    "id": "place-16",
+    "theme": "places",
+    "korean": "약국",
+    "translation": "аптека",
+    "transcription": "Яккук"
+  },
+  {
+    "id": "place-17",
+    "theme": "places",
+    "korean": "우체국",
+    "translation": "почта",
+    "transcription": "Учхэгук"
+  },
+  {
+    "id": "place-18",
+    "theme": "places",
+    "korean": "경찰서",
+    "translation": "полиция",
+    "transcription": "Кёнчальсŏ"
+  },
+  {
+    "id": "place-19",
+    "theme": "places",
+    "korean": "소방서",
+    "translation": "пожарная",
+    "transcription": "Собансŏ"
+  },
+  {
+    "id": "place-20",
+    "theme": "places",
+    "korean": "시청",
+    "translation": "мэрия",
+    "transcription": "Сичхон"
+  },
+  {
+    "id": "place-21",
+    "theme": "places",
+    "korean": "공항",
+    "translation": "аэропорт",
+    "transcription": "Конхан"
+  },
+  {
+    "id": "place-22",
+    "theme": "places",
+    "korean": "터미널",
+    "translation": "терминал",
+    "transcription": "Тхŏминŏль"
+  },
+  {
+    "id": "place-23",
+    "theme": "places",
+    "korean": "호텔",
+    "translation": "отель",
+    "transcription": "Хотхель"
+  },
+  {
+    "id": "place-24",
+    "theme": "places",
+    "korean": "펜션",
+    "translation": "гостевой дом",
+    "transcription": "Пхенсион"
+  },
+  {
+    "id": "place-25",
+    "theme": "places",
+    "korean": "모텔",
+    "translation": "мотель",
+    "transcription": "Мотхель"
+  },
+  {
+    "id": "place-26",
+    "theme": "places",
+    "korean": "주유소",
+    "translation": "заправка",
+    "transcription": "Чуюсо"
+  },
+  {
+    "id": "place-27",
+    "theme": "places",
+    "korean": "주차장",
+    "translation": "парковка",
+    "transcription": "Чучхаджан"
+  },
+  {
+    "id": "place-28",
+    "theme": "places",
+    "korean": "교차로",
+    "translation": "перекрёсток",
+    "transcription": "Кёчхаро"
+  },
+  {
+    "id": "place-29",
+    "theme": "places",
+    "korean": "횡단보도",
+    "translation": "пешеходный переход",
+    "transcription": "Хэнданбодо"
+  },
+  {
+    "id": "place-30",
+    "theme": "places",
+    "korean": "다리",
+    "translation": "мост",
+    "transcription": "Тари"
+  },
+  {
+    "id": "place-31",
+    "theme": "places",
+    "korean": "강",
+    "translation": "река",
+    "transcription": "Кан"
+  },
+  {
+    "id": "place-32",
+    "theme": "places",
+    "korean": "바다",
+    "translation": "море",
+    "transcription": "Пада"
+  },
+  {
+    "id": "place-33",
+    "theme": "places",
+    "korean": "산",
+    "translation": "гора",
+    "transcription": "Сан"
+  },
+  {
+    "id": "place-34",
+    "theme": "places",
+    "korean": "섬",
+    "translation": "остров",
+    "transcription": "Сŏм"
+  },
+  {
+    "id": "place-35",
+    "theme": "places",
+    "korean": "호수",
+    "translation": "озеро",
+    "transcription": "Хосу"
+  },
+  {
+    "id": "place-36",
+    "theme": "places",
+    "korean": "숲",
+    "translation": "лес",
+    "transcription": "Суп"
+  },
+  {
+    "id": "place-37",
+    "theme": "places",
+    "korean": "들판",
+    "translation": "поле",
+    "transcription": "Тыльпхан"
+  },
+  {
+    "id": "place-38",
+    "theme": "places",
+    "korean": "사막",
+    "translation": "пустыня",
+    "transcription": "Самак"
+  },
+  {
+    "id": "place-39",
+    "theme": "places",
+    "korean": "동쪽",
+    "translation": "восток",
+    "transcription": "Тонччок"
+  },
+  {
+    "id": "place-40",
+    "theme": "places",
+    "korean": "서쪽",
+    "translation": "запад",
+    "transcription": "Сŏччок"
+  },
+  {
+    "id": "place-41",
+    "theme": "places",
+    "korean": "남쪽",
+    "translation": "юг",
+    "transcription": "Намччок"
+  },
+  {
+    "id": "place-42",
+    "theme": "places",
+    "korean": "북쪽",
+    "translation": "север",
+    "transcription": "Пукччок"
+  },
+  {
+    "id": "place-43",
+    "theme": "places",
+    "korean": "앞",
+    "translation": "перед",
+    "transcription": "Ап"
+  },
+  {
+    "id": "place-44",
+    "theme": "places",
+    "korean": "뒤",
+    "translation": "зад",
+    "transcription": "Тви"
+  },
+  {
+    "id": "place-45",
+    "theme": "places",
+    "korean": "옆",
+    "translation": "рядом",
+    "transcription": "Йŏп"
+  },
+  {
+    "id": "place-46",
+    "theme": "places",
+    "korean": "위",
+    "translation": "верх",
+    "transcription": "Ви"
+  },
+  {
+    "id": "place-47",
+    "theme": "places",
+    "korean": "아래",
+    "translation": "низ",
+    "transcription": "Арэ"
+  },
+  {
+    "id": "place-48",
+    "theme": "places",
+    "korean": "가까이",
+    "translation": "близко",
+    "transcription": "Каккай"
+  },
+  {
+    "id": "place-49",
+    "theme": "places",
+    "korean": "멀리",
+    "translation": "далеко",
+    "transcription": "Мŏлли"
+  },
+  {
+    "id": "place-50",
+    "theme": "places",
+    "korean": "안쪽",
+    "translation": "внутри",
+    "transcription": "Анччок"
+  },
+  {
+    "id": "place-51",
+    "theme": "places",
+    "korean": "밖",
+    "translation": "снаружи",
+    "transcription": "Пак"
+  },
+  {
+    "id": "place-52",
+    "theme": "places",
+    "korean": "입구",
+    "translation": "вход",
+    "transcription": "Ипку"
+  },
+  {
+    "id": "place-53",
+    "theme": "places",
+    "korean": "출구",
+    "translation": "выход",
+    "transcription": "Чхульку"
+  },
+  {
+    "id": "place-54",
+    "theme": "places",
+    "korean": "계단",
+    "translation": "лестница",
+    "transcription": "Кэдан"
+  },
+  {
+    "id": "place-55",
+    "theme": "places",
+    "korean": "엘리베이터",
+    "translation": "лифт",
+    "transcription": "Эллибэйтхŏ"
+  },
+  {
+    "id": "place-56",
+    "theme": "places",
+    "korean": "복도",
+    "translation": "коридор",
+    "transcription": "Покто"
+  },
+  {
+    "id": "place-57",
+    "theme": "places",
+    "korean": "방",
+    "translation": "комната",
+    "transcription": "Пан"
+  },
+  {
+    "id": "place-58",
+    "theme": "places",
+    "korean": "화장실",
+    "translation": "туалет",
+    "transcription": "Хваджансиль"
+  },
+  {
+    "id": "place-59",
+    "theme": "places",
+    "korean": "부엌",
+    "translation": "кухня",
+    "transcription": "Пуŏк"
+  },
+  {
+    "id": "place-60",
+    "theme": "places",
+    "korean": "거실",
+    "translation": "гостиная",
+    "transcription": "Кŏсиль"
+  },
+  {
+    "id": "place-61",
+    "theme": "places",
+    "korean": "베란да",
+    "translation": "балкон",
+    "transcription": "Пэранда"
+  },
+  {
+    "id": "place-62",
+    "theme": "places",
+    "korean": "지하",
+    "translation": "подвал",
+    "transcription": "Чиха"
+  },
+  {
+    "id": "place-63",
+    "theme": "places",
+    "korean": "옥상",
+    "translation": "крыша",
+    "transcription": "Оксан"
+  },
+  {
+    "id": "cloth-1",
+    "theme": "clothing",
+    "korean": "옷",
+    "translation": "одежда",
+    "transcription": "От"
+  },
+  {
+    "id": "cloth-2",
+    "theme": "clothing",
+    "korean": "셔츠",
+    "translation": "рубашка",
+    "transcription": "Шётчхы"
+  },
+  {
+    "id": "cloth-3",
+    "theme": "clothing",
+    "korean": "티셔츠",
+    "translation": "футболка",
+    "transcription": "Тишётчхы"
+  },
+  {
+    "id": "cloth-4",
+    "theme": "clothing",
+    "korean": "바지",
+    "translation": "брюки",
+    "transcription": "Паджи"
+  },
+  {
+    "id": "cloth-5",
+    "theme": "clothing",
+    "korean": "청바지",
+    "translation": "джинсы",
+    "transcription": "Чхŏнбаджи"
+  },
+  {
+    "id": "cloth-6",
+    "theme": "clothing",
+    "korean": "치마",
+    "translation": "юбка",
+    "transcription": "Чхима"
+  },
+  {
+    "id": "cloth-7",
+    "theme": "clothing",
+    "korean": "드레스",
+    "translation": "платье",
+    "transcription": "Дыресŭ"
+  },
+  {
+    "id": "cloth-8",
+    "theme": "clothing",
+    "korean": "코트",
+    "translation": "пальто",
+    "transcription": "Кхотхŭ"
+  },
+  {
+    "id": "cloth-9",
+    "theme": "clothing",
+    "korean": "재킷",
+    "translation": "куртка",
+    "transcription": "Чэкит"
+  },
+  {
+    "id": "cloth-10",
+    "theme": "clothing",
+    "korean": "패딩",
+    "translation": "пуховик",
+    "transcription": "Пхэдин"
+  },
+  {
+    "id": "cloth-11",
+    "theme": "clothing",
+    "korean": "후드",
+    "translation": "толстовка с капюшоном",
+    "transcription": "Худŭ"
+  },
+  {
+    "id": "cloth-12",
+    "theme": "clothing",
+    "korean": "스웨터",
+    "translation": "свитер",
+    "transcription": "Сывэтхŏ"
+  },
+  {
+    "id": "cloth-13",
+    "theme": "clothing",
+    "korean": "가디건",
+    "translation": "кардиган",
+    "transcription": "Кадиган"
+  },
+  {
+    "id": "cloth-14",
+    "theme": "clothing",
+    "korean": "양말",
+    "translation": "носки",
+    "transcription": "Янмаль"
+  },
+  {
+    "id": "cloth-15",
+    "theme": "clothing",
+    "korean": "신발",
+    "translation": "обувь",
+    "transcription": "Синбаль"
+  },
+  {
+    "id": "cloth-16",
+    "theme": "clothing",
+    "korean": "운동화",
+    "translation": "кроссовки",
+    "transcription": "Ундонхва"
+  },
+  {
+    "id": "cloth-17",
+    "theme": "clothing",
+    "korean": "구두",
+    "translation": "туфли",
+    "transcription": "Куду"
+  },
+  {
+    "id": "cloth-18",
+    "theme": "clothing",
+    "korean": "샌들",
+    "translation": "сандалии",
+    "transcription": "Сэндыль"
+  },
+  {
+    "id": "cloth-19",
+    "theme": "clothing",
+    "korean": "모자",
+    "translation": "шапка",
+    "transcription": "Моджа"
+  },
+  {
+    "id": "cloth-20",
+    "theme": "clothing",
+    "korean": "장갑",
+    "translation": "перчатки",
+    "transcription": "Чангам"
+  },
+  {
+    "id": "cloth-21",
+    "theme": "clothing",
+    "korean": "목도리",
+    "translation": "шарф",
+    "transcription": "Моктори"
+  },
+  {
+    "id": "cloth-22",
+    "theme": "clothing",
+    "korean": "벨트",
+    "translation": "ремень",
+    "transcription": "Пелтхŭ"
+  },
+  {
+    "id": "cloth-23",
+    "theme": "clothing",
+    "korean": "양복",
+    "translation": "костюм",
+    "transcription": "Янбок"
+  },
+  {
+    "id": "cloth-24",
+    "theme": "clothing",
+    "korean": "네크타이",
+    "translation": "галстук",
+    "transcription": "Некхытхай"
+  },
+  {
+    "id": "cloth-25",
+    "theme": "clothing",
+    "korean": "속옷",
+    "translation": "нижнее бельё",
+    "transcription": "Согот"
+  },
+  {
+    "id": "cloth-26",
+    "theme": "clothing",
+    "korean": "잠옷",
+    "translation": "пижама",
+    "transcription": "Чамот"
+  },
+  {
+    "id": "cloth-27",
+    "theme": "clothing",
+    "korean": "비옷",
+    "translation": "дождевик",
+    "transcription": "Биот"
+  },
+  {
+    "id": "cloth-28",
+    "theme": "clothing",
+    "korean": "우산",
+    "translation": "зонт",
+    "transcription": "Усан"
+  },
+  {
+    "id": "cloth-29",
+    "theme": "clothing",
+    "korean": "선글라스",
+    "translation": "солнечные очки",
+    "transcription": "Сŏнгылласŭ"
+  },
+  {
+    "id": "cloth-30",
+    "theme": "clothing",
+    "korean": "안경",
+    "translation": "очки",
+    "transcription": "Ангён"
+  },
+  {
+    "id": "cloth-31",
+    "theme": "clothing",
+    "korean": "장화",
+    "translation": "сапоги",
+    "transcription": "Чанхва"
+  },
+  {
+    "id": "cloth-32",
+    "theme": "clothing",
+    "korean": "슬리퍼",
+    "translation": "тапочки",
+    "transcription": "Сыллипхŏ"
+  },
+  {
+    "id": "cloth-33",
+    "theme": "clothing",
+    "korean": "빨간색",
+    "translation": "красный цвет",
+    "transcription": "Ппальгансэк"
+  },
+  {
+    "id": "cloth-34",
+    "theme": "clothing",
+    "korean": "파란색",
+    "translation": "синий цвет",
+    "transcription": "Пхарансэк"
+  },
+  {
+    "id": "cloth-35",
+    "theme": "clothing",
+    "korean": "노란색",
+    "translation": "жёлтый цвет",
+    "transcription": "Норансэк"
+  },
+  {
+    "id": "cloth-36",
+    "theme": "clothing",
+    "korean": "초록색",
+    "translation": "зелёный цвет",
+    "transcription": "Чорокссэк"
+  },
+  {
+    "id": "cloth-37",
+    "theme": "clothing",
+    "korean": "보라색",
+    "translation": "фиолетовый цвет",
+    "transcription": "Порасэк"
+  },
+  {
+    "id": "cloth-38",
+    "theme": "clothing",
+    "korean": "분홍색",
+    "translation": "розовый цвет",
+    "transcription": "Пунхонсэк"
+  },
+  {
+    "id": "cloth-39",
+    "theme": "clothing",
+    "korean": "주황색",
+    "translation": "оранжевый цвет",
+    "transcription": "Чухуансэк"
+  },
+  {
+    "id": "cloth-40",
+    "theme": "clothing",
+    "korean": "갈색",
+    "translation": "коричневый цвет",
+    "transcription": "Кальссэк"
+  },
+  {
+    "id": "cloth-41",
+    "theme": "clothing",
+    "korean": "회색",
+    "translation": "серый цвет",
+    "transcription": "Хвэссэк"
+  },
+  {
+    "id": "cloth-42",
+    "theme": "clothing",
+    "korean": "검은색",
+    "translation": "чёрный цвет",
+    "transcription": "Кŏмыннсэк"
+  },
+  {
+    "id": "cloth-43",
+    "theme": "clothing",
+    "korean": "흰색",
+    "translation": "белый цвет",
+    "transcription": "Хинсэ크"
+  },
+  {
+    "id": "cloth-44",
+    "theme": "clothing",
+    "korean": "금색",
+    "translation": "золотой цвет",
+    "transcription": "Кŭмсэк"
+  },
+  {
+    "id": "cloth-45",
+    "theme": "clothing",
+    "korean": "은색",
+    "translation": "серебряный цвет",
+    "transcription": "Ынсэк"
+  },
+  {
+    "id": "cloth-46",
+    "theme": "clothing",
+    "korean": "무지개색",
+    "translation": "радужный",
+    "transcription": "Муджигэсэк"
+  },
+  {
+    "id": "cloth-47",
+    "theme": "clothing",
+    "korean": "밝은 색",
+    "translation": "светлый цвет",
+    "transcription": "Пальгŭн сэк"
+  },
+  {
+    "id": "cloth-48",
+    "theme": "clothing",
+    "korean": "어두운 색",
+    "translation": "тёмный цвет",
+    "transcription": "Одуŭн сэк"
+  },
+  {
+    "id": "cloth-49",
+    "theme": "clothing",
+    "korean": "스트라이프",
+    "translation": "полоска",
+    "transcription": "Сытырайпŭ"
+  },
+  {
+    "id": "cloth-50",
+    "theme": "clothing",
+    "korean": "도트",
+    "translation": "горошек",
+    "transcription": "Тотхŭ"
+  },
+  {
+    "id": "cloth-51",
+    "theme": "clothing",
+    "korean": "체크",
+    "translation": "клетка",
+    "transcription": "Чхэк"
+  },
+  {
+    "id": "cloth-52",
+    "theme": "clothing",
+    "korean": "무늬",
+    "translation": "узор",
+    "transcription": "Муни"
+  },
+  {
+    "id": "cloth-53",
+    "theme": "clothing",
+    "korean": "사이즈",
+    "translation": "размер",
+    "transcription": "Сайджы"
+  },
+  {
+    "id": "cloth-54",
+    "theme": "clothing",
+    "korean": "스니커즈",
+    "translation": "кеды",
+    "transcription": "Сыникхŏджы"
+  },
+  {
+    "id": "cloth-55",
+    "theme": "clothing",
+    "korean": "헤어핀",
+    "translation": "заколка",
+    "transcription": "Хэŏпхин"
+  },
+  {
+    "id": "cloth-56",
+    "theme": "clothing",
+    "korean": "반바지",
+    "translation": "шорты",
+    "transcription": "Панбаджи"
+  },
+  {
+    "id": "cloth-57",
+    "theme": "clothing",
+    "korean": "원피스",
+    "translation": "платье цельное",
+    "transcription": "Вŏнписŭ"
+  },
+  {
+    "id": "cloth-58",
+    "theme": "clothing",
+    "korean": "운동복",
+    "translation": "спортивный костюм",
+    "transcription": "Ундонбок"
+  },
+  {
+    "id": "cloth-59",
+    "theme": "clothing",
+    "korean": "한복",
+    "translation": "ханбок",
+    "transcription": "Ханбок"
+  },
+  {
+    "id": "cloth-60",
+    "theme": "clothing",
+    "korean": "레깅스",
+    "translation": "легинсы",
+    "transcription": "Рэггингсŭ"
+  },
+  {
+    "id": "weather-1",
+    "theme": "weather",
+    "korean": "날씨",
+    "translation": "погода",
+    "transcription": "Нальсси"
+  },
+  {
+    "id": "weather-2",
+    "theme": "weather",
+    "korean": "맑음",
+    "translation": "ясно",
+    "transcription": "Мальгŭм"
+  },
+  {
+    "id": "weather-3",
+    "theme": "weather",
+    "korean": "흐림",
+    "translation": "пасмурно",
+    "transcription": "Хырим"
+  },
+  {
+    "id": "weather-4",
+    "theme": "weather",
+    "korean": "비",
+    "translation": "дождь",
+    "transcription": "Би"
+  },
+  {
+    "id": "weather-5",
+    "theme": "weather",
+    "korean": "눈",
+    "translation": "снег",
+    "transcription": "Нун"
+  },
+  {
+    "id": "weather-6",
+    "theme": "weather",
+    "korean": "바람",
+    "translation": "ветер",
+    "transcription": "Парам"
+  },
+  {
+    "id": "weather-7",
+    "theme": "weather",
+    "korean": "태풍",
+    "translation": "тайфун",
+    "transcription": "Тхэпхун"
+  },
+  {
+    "id": "weather-8",
+    "theme": "weather",
+    "korean": "천둥",
+    "translation": "гром",
+    "transcription": "Чхондун"
+  },
+  {
+    "id": "weather-9",
+    "theme": "weather",
+    "korean": "번개",
+    "translation": "молния",
+    "transcription": "Пŏнгэ"
+  },
+  {
+    "id": "weather-10",
+    "theme": "weather",
+    "korean": "무지개",
+    "translation": "радуга",
+    "transcription": "Муджигэ"
+  },
+  {
+    "id": "weather-11",
+    "theme": "weather",
+    "korean": "구름",
+    "translation": "облако",
+    "transcription": "Кулым"
+  },
+  {
+    "id": "weather-12",
+    "theme": "weather",
+    "korean": "안개",
+    "translation": "туман",
+    "transcription": "Ангэ"
+  },
+  {
+    "id": "weather-13",
+    "theme": "weather",
+    "korean": "미세먼지",
+    "translation": "мелкая пыль",
+    "transcription": "Мисэ мŏнчжи"
+  },
+  {
+    "id": "weather-14",
+    "theme": "weather",
+    "korean": "황사",
+    "translation": "жёлтая пыль",
+    "transcription": "Хванса"
+  },
+  {
+    "id": "weather-15",
+    "theme": "weather",
+    "korean": "폭우",
+    "translation": "ливень",
+    "transcription": "Поку"
+  },
+  {
+    "id": "weather-16",
+    "theme": "weather",
+    "korean": "폭설",
+    "translation": "снегопад",
+    "transcription": "Поксŏль"
+  },
+  {
+    "id": "weather-17",
+    "theme": "weather",
+    "korean": "가뭄",
+    "translation": "засуха",
+    "transcription": "Камум"
+  },
+  {
+    "id": "weather-18",
+    "theme": "weather",
+    "korean": "홍수",
+    "translation": "наводнение",
+    "transcription": "Хонсу"
+  },
+  {
+    "id": "weather-19",
+    "theme": "weather",
+    "korean": "지진",
+    "translation": "землетрясение",
+    "transcription": "Чичин"
+  },
+  {
+    "id": "weather-20",
+    "theme": "weather",
+    "korean": "산불",
+    "translation": "лесной пожар",
+    "transcription": "Санбуль"
+  },
+  {
+    "id": "weather-21",
+    "theme": "weather",
+    "korean": "햇살",
+    "translation": "солнечные лучи",
+    "transcription": "Хэссаль"
+  },
+  {
+    "id": "weather-22",
+    "theme": "weather",
+    "korean": "기온",
+    "translation": "температура",
+    "transcription": "Кион"
+  },
+  {
+    "id": "weather-23",
+    "theme": "weather",
+    "korean": "습도",
+    "translation": "влажность",
+    "transcription": "Сŭпто"
+  },
+  {
+    "id": "weather-24",
+    "theme": "weather",
+    "korean": "바닷가",
+    "translation": "побережье",
+    "transcription": "Падаткка"
+  },
+  {
+    "id": "weather-25",
+    "theme": "weather",
+    "korean": "산속",
+    "translation": "в горах",
+    "transcription": "Сансок"
+  },
+  {
+    "id": "weather-26",
+    "theme": "weather",
+    "korean": "들",
+    "translation": "поле",
+    "transcription": "Тыль"
+  },
+  {
+    "id": "weather-27",
+    "theme": "weather",
+    "korean": "숲길",
+    "translation": "лесная тропа",
+    "transcription": "Супкиль"
+  },
+  {
+    "id": "weather-28",
+    "theme": "weather",
+    "korean": "계곡",
+    "translation": "долина",
+    "transcription": "Кэгок"
+  },
+  {
+    "id": "weather-29",
+    "theme": "weather",
+    "korean": "폭포",
+    "translation": "водопад",
+    "transcription": "Покпхо"
+  },
+  {
+    "id": "weather-30",
+    "theme": "weather",
+    "korean": "호숫가",
+    "translation": "берег озера",
+    "transcription": "Хосуткка"
+  },
+  {
+    "id": "weather-31",
+    "theme": "weather",
+    "korean": "자연",
+    "translation": "природа",
+    "transcription": "Чайŏн"
+  },
+  {
+    "id": "weather-32",
+    "theme": "weather",
+    "korean": "환경",
+    "translation": "окружающая среда",
+    "transcription": "Хвангён"
+  },
+  {
+    "id": "weather-33",
+    "theme": "weather",
+    "korean": "오존층",
+    "translation": "озоновый слой",
+    "transcription": "Оджончхун"
+  },
+  {
+    "id": "weather-34",
+    "theme": "weather",
+    "korean": "하늘",
+    "translation": "небо",
+    "transcription": "Ханŭль"
+  },
+  {
+    "id": "weather-35",
+    "theme": "weather",
+    "korean": "별",
+    "translation": "звезда",
+    "transcription": "Пхёль"
+  },
+  {
+    "id": "weather-36",
+    "theme": "weather",
+    "korean": "달",
+    "translation": "луна",
+    "transcription": "Таль"
+  },
+  {
+    "id": "weather-37",
+    "theme": "weather",
+    "korean": "햇빛",
+    "translation": "солнечный свет",
+    "transcription": "Хэппит"
+  },
+  {
+    "id": "weather-38",
+    "theme": "weather",
+    "korean": "그림자",
+    "translation": "тень",
+    "transcription": "Кыримджа"
+  },
+  {
+    "id": "weather-39",
+    "theme": "weather",
+    "korean": "이슬",
+    "translation": "роса",
+    "transcription": "Исŭль"
+  },
+  {
+    "id": "weather-40",
+    "theme": "weather",
+    "korean": "서리",
+    "translation": "иней",
+    "transcription": "Сŏри"
+  },
+  {
+    "id": "weather-41",
+    "theme": "weather",
+    "korean": "우백",
+    "translation": "град",
+    "transcription": "Убэк"
+  },
+  {
+    "id": "weather-42",
+    "theme": "weather",
+    "korean": "일출",
+    "translation": "восход солнца",
+    "transcription": "Ильчхуль"
+  },
+  {
+    "id": "weather-43",
+    "theme": "weather",
+    "korean": "일몰",
+    "translation": "закат",
+    "transcription": "Ильмоль"
+  },
+  {
+    "id": "weather-44",
+    "theme": "weather",
+    "korean": "조수",
+    "translation": "прилив",
+    "transcription": "Чосу"
+  },
+  {
+    "id": "weather-45",
+    "theme": "weather",
+    "korean": "썰물",
+    "translation": "отлив",
+    "transcription": "Сŏльмуль"
+  },
+  {
+    "id": "weather-46",
+    "theme": "weather",
+    "korean": "파도",
+    "translation": "волна",
+    "transcription": "Пхадо"
+  },
+  {
+    "id": "weather-47",
+    "theme": "weather",
+    "korean": "모래",
+    "translation": "песок",
+    "transcription": "Морэ"
+  },
+  {
+    "id": "weather-48",
+    "theme": "weather",
+    "korean": "돌",
+    "translation": "камень",
+    "transcription": "Толь"
+  },
+  {
+    "id": "weather-49",
+    "theme": "weather",
+    "korean": "흙",
+    "translation": "земля",
+    "transcription": "Хыг"
+  },
+  {
+    "id": "weather-50",
+    "theme": "weather",
+    "korean": "산림",
+    "translation": "лесной массив",
+    "transcription": "Санлим"
+  },
+  {
+    "id": "weather-51",
+    "theme": "weather",
+    "korean": "습지",
+    "translation": "болото",
+    "transcription": "Сŭпчи"
+  },
+  {
+    "id": "weather-52",
+    "theme": "weather",
+    "korean": "해류",
+    "translation": "морское течение",
+    "transcription": "Хэлю"
+  },
+  {
+    "id": "weather-53",
+    "theme": "weather",
+    "korean": "소나기",
+    "translation": "ливень",
+    "transcription": "Сонаги"
+  },
+  {
+    "id": "weather-54",
+    "theme": "weather",
+    "korean": "진눈깨비",
+    "translation": "мокрый снег",
+    "transcription": "Чиндунккэби"
+  },
+  {
+    "id": "weather-55",
+    "theme": "weather",
+    "korean": "산바람",
+    "translation": "горный ветер",
+    "transcription": "Санбарам"
+  },
+  {
+    "id": "hobby-1",
+    "theme": "hobbies",
+    "korean": "취미",
+    "translation": "хобби",
+    "transcription": "Чхвими"
+  },
+  {
+    "id": "hobby-2",
+    "theme": "hobbies",
+    "korean": "독서",
+    "translation": "чтение",
+    "transcription": "Токсŏ"
+  },
+  {
+    "id": "hobby-3",
+    "theme": "hobbies",
+    "korean": "영화",
+    "translation": "кино",
+    "transcription": "Йŏнхва"
+  },
+  {
+    "id": "hobby-4",
+    "theme": "hobbies",
+    "korean": "드라마",
+    "translation": "дорама",
+    "transcription": "Дырама"
+  },
+  {
+    "id": "hobby-5",
+    "theme": "hobbies",
+    "korean": "음악",
+    "translation": "музыка",
+    "transcription": "Ымак"
+  },
+  {
+    "id": "hobby-6",
+    "theme": "hobbies",
+    "korean": "노래방",
+    "translation": "караоке",
+    "transcription": "Норэбан"
+  },
+  {
+    "id": "hobby-7",
+    "theme": "hobbies",
+    "korean": "게임",
+    "translation": "игра",
+    "transcription": "Кэим"
+  },
+  {
+    "id": "hobby-8",
+    "theme": "hobbies",
+    "korean": "스포츠",
+    "translation": "спорт",
+    "transcription": "Сыпхочхы"
+  },
+  {
+    "id": "hobby-9",
+    "theme": "hobbies",
+    "korean": "축구",
+    "translation": "футбол",
+    "transcription": "Чхукку"
+  },
+  {
+    "id": "hobby-10",
+    "theme": "hobbies",
+    "korean": "야구",
+    "translation": "бейсбол",
+    "transcription": "Яку"
+  },
+  {
+    "id": "hobby-11",
+    "theme": "hobbies",
+    "korean": "농구",
+    "translation": "баскетбол",
+    "transcription": "Нонгу"
+  },
+  {
+    "id": "hobby-12",
+    "theme": "hobbies",
+    "korean": "배드민턴",
+    "translation": "бадминтон",
+    "transcription": "Пэдыминтŏн"
+  },
+  {
+    "id": "hobby-13",
+    "theme": "hobbies",
+    "korean": "테니스",
+    "translation": "теннис",
+    "transcription": "Тхэнисŭ"
+  },
+  {
+    "id": "hobby-14",
+    "theme": "hobbies",
+    "korean": "탁구",
+    "translation": "настольный теннис",
+    "transcription": "Тхакку"
+  },
+  {
+    "id": "hobby-15",
+    "theme": "hobbies",
+    "korean": "수영",
+    "translation": "плавание",
+    "transcription": "Суён"
+  },
+  {
+    "id": "hobby-16",
+    "theme": "hobbies",
+    "korean": "스키",
+    "translation": "лыжи",
+    "transcription": "Сыкхи"
+  },
+  {
+    "id": "hobby-17",
+    "theme": "hobbies",
+    "korean": "스케이트",
+    "translation": "коньки",
+    "transcription": "Сыкхэйтхŭ"
+  },
+  {
+    "id": "hobby-18",
+    "theme": "hobbies",
+    "korean": "등산",
+    "translation": "поход в горы",
+    "transcription": "Тŭнсан"
+  },
+  {
+    "id": "hobby-19",
+    "theme": "hobbies",
+    "korean": "캠핑",
+    "translation": "кемпинг",
+    "transcription": "Кхэмпхинг"
+  },
+  {
+    "id": "hobby-20",
+    "theme": "hobbies",
+    "korean": "낚시",
+    "translation": "рыбалка",
+    "transcription": "Наксси"
+  },
+  {
+    "id": "hobby-21",
+    "theme": "hobbies",
+    "korean": "그림",
+    "translation": "рисунок",
+    "transcription": "Кырим"
+  },
+  {
+    "id": "hobby-22",
+    "theme": "hobbies",
+    "korean": "사진",
+    "translation": "фотография",
+    "transcription": "Саджин"
+  },
+  {
+    "id": "hobby-23",
+    "theme": "hobbies",
+    "korean": "요리",
+    "translation": "кулинария",
+    "transcription": "Йори"
+  },
+  {
+    "id": "hobby-24",
+    "theme": "hobbies",
+    "korean": "댄스",
+    "translation": "танцы",
+    "transcription": "Тэнсŭ"
+  },
+  {
+    "id": "hobby-25",
+    "theme": "hobbies",
+    "korean": "악기",
+    "translation": "музыкальный инструмент",
+    "transcription": "Акки"
+  },
+  {
+    "id": "hobby-26",
+    "theme": "hobbies",
+    "korean": "기타",
+    "translation": "гитара",
+    "transcription": "Кита"
+  },
+  {
+    "id": "hobby-27",
+    "theme": "hobbies",
+    "korean": "피아노",
+    "translation": "пианино",
+    "transcription": "Пиано"
+  },
+  {
+    "id": "hobby-28",
+    "theme": "hobbies",
+    "korean": "바이올린",
+    "translation": "скрипка",
+    "transcription": "Пайоллин"
+  },
+  {
+    "id": "hobby-29",
+    "theme": "hobbies",
+    "korean": "만화",
+    "translation": "манхва",
+    "transcription": "Манхва"
+  },
+  {
+    "id": "hobby-30",
+    "theme": "hobbies",
+    "korean": "웹툰",
+    "translation": "вебтун",
+    "transcription": "Вэптун"
+  },
+  {
+    "id": "hobby-31",
+    "theme": "hobbies",
+    "korean": "박물관",
+    "translation": "музей",
+    "transcription": "Панмульгван"
+  },
+  {
+    "id": "hobby-32",
+    "theme": "hobbies",
+    "korean": "미술관",
+    "translation": "художественный музей",
+    "transcription": "Мисульгван"
+  },
+  {
+    "id": "hobby-33",
+    "theme": "hobbies",
+    "korean": "공연",
+    "translation": "спектакль",
+    "transcription": "Конъён"
+  },
+  {
+    "id": "hobby-34",
+    "theme": "hobbies",
+    "korean": "콘서트",
+    "translation": "концерт",
+    "transcription": "Консŏтхŭ"
+  },
+  {
+    "id": "hobby-35",
+    "theme": "hobbies",
+    "korean": "전시회",
+    "translation": "выставка",
+    "transcription": "Чонсихвэ"
+  },
+  {
+    "id": "hobby-36",
+    "theme": "hobbies",
+    "korean": "미술",
+    "translation": "изобразительное искусство",
+    "transcription": "Мисуль"
+  },
+  {
+    "id": "hobby-37",
+    "theme": "hobbies",
+    "korean": "사진기",
+    "translation": "фотоаппарат",
+    "transcription": "Саджинги"
+  },
+  {
+    "id": "hobby-38",
+    "theme": "hobbies",
+    "korean": "스마트폰",
+    "translation": "смартфон",
+    "transcription": "Сыматхўн"
+  },
+  {
+    "id": "hobby-39",
+    "theme": "hobbies",
+    "korean": "블로그",
+    "translation": "блог",
+    "transcription": "Быллогŭ"
+  },
+  {
+    "id": "hobby-40",
+    "theme": "hobbies",
+    "korean": "바둑",
+    "translation": "игра в го",
+    "transcription": "Падук"
+  },
+  {
+    "id": "hobby-41",
+    "theme": "hobbies",
+    "korean": "장기",
+    "translation": "корейские шахматы",
+    "transcription": "Чанги"
+  },
+  {
+    "id": "hobby-42",
+    "theme": "hobbies",
+    "korean": "카드게임",
+    "translation": "карточная игра",
+    "transcription": "Кхадү кэим"
+  },
+  {
+    "id": "hobby-43",
+    "theme": "hobbies",
+    "korean": "보드게임",
+    "translation": "настольная игра",
+    "transcription": "Подү кэим"
+  },
+  {
+    "id": "hobby-44",
+    "theme": "hobbies",
+    "korean": "전자책",
+    "translation": "электронная книга",
+    "transcription": "Чŏнджачхэ크"
+  },
+  {
+    "id": "hobby-45",
+    "theme": "hobbies",
+    "korean": "유튜브",
+    "translation": "YouTube",
+    "transcription": "Ютхюбу"
+  },
+  {
+    "id": "hobby-46",
+    "theme": "hobbies",
+    "korean": "퀴즈",
+    "translation": "викторина",
+    "transcription": "Кхвисŭ"
+  },
+  {
+    "id": "hobby-47",
+    "theme": "hobbies",
+    "korean": "퍼즐",
+    "translation": "головоломка",
+    "transcription": "Пхŏджыль"
+  },
+  {
+    "id": "hobby-48",
+    "theme": "hobbies",
+    "korean": "e스포츠",
+    "translation": "киберспорт",
+    "transcription": "И-спхочхы"
+  },
+  {
+    "id": "hobby-49",
+    "theme": "hobbies",
+    "korean": "뜨개질",
+    "translation": "вязание",
+    "transcription": "Тыккэджиль"
+  },
+  {
+    "id": "hobby-50",
+    "theme": "hobbies",
+    "korean": "자수",
+    "translation": "вышивка",
+    "transcription": "Чадсу"
+  },
+  {
+    "id": "job-1",
+    "theme": "jobs",
+    "korean": "직업",
+    "translation": "профессия",
+    "transcription": "Чигŏп"
+  },
+  {
+    "id": "job-2",
+    "theme": "jobs",
+    "korean": "의사",
+    "translation": "врач",
+    "transcription": "Ыса"
+  },
+  {
+    "id": "job-3",
+    "theme": "jobs",
+    "korean": "간호사",
+    "translation": "медсестра",
+    "transcription": "Канхоса"
+  },
+  {
+    "id": "job-4",
+    "theme": "jobs",
+    "korean": "선생님",
+    "translation": "учитель",
+    "transcription": "Сонсэнним"
+  },
+  {
+    "id": "job-5",
+    "theme": "jobs",
+    "korean": "학생",
+    "translation": "студент",
+    "transcription": "Хакссэн"
+  },
+  {
+    "id": "job-6",
+    "theme": "jobs",
+    "korean": "경찰",
+    "translation": "полицейский",
+    "transcription": "Кёнчаль"
+  },
+  {
+    "id": "job-7",
+    "theme": "jobs",
+    "korean": "소방관",
+    "translation": "пожарный",
+    "transcription": "Собангуан"
+  },
+  {
+    "id": "job-8",
+    "theme": "jobs",
+    "korean": "군인",
+    "translation": "военный",
+    "transcription": "Кунин"
+  },
+  {
+    "id": "job-9",
+    "theme": "jobs",
+    "korean": "변호사",
+    "translation": "адвокат",
+    "transcription": "Пьŏнхоса"
+  },
+  {
+    "id": "job-10",
+    "theme": "jobs",
+    "korean": "판사",
+    "translation": "судья",
+    "transcription": "Пхальса"
+  },
+  {
+    "id": "job-11",
+    "theme": "jobs",
+    "korean": "기자",
+    "translation": "журналист",
+    "transcription": "Киджа"
+  },
+  {
+    "id": "job-12",
+    "theme": "jobs",
+    "korean": "요리사",
+    "translation": "повар",
+    "transcription": "Йориса"
+  },
+  {
+    "id": "job-13",
+    "theme": "jobs",
+    "korean": "운전기사",
+    "translation": "водитель",
+    "transcription": "Унджŏнкиса"
+  },
+  {
+    "id": "job-14",
+    "theme": "jobs",
+    "korean": "건축가",
+    "translation": "архитектор",
+    "transcription": "Кŏнчхукка"
+  },
+  {
+    "id": "job-15",
+    "theme": "jobs",
+    "korean": "디자이너",
+    "translation": "дизайнер",
+    "transcription": "Диджаинŏ"
+  },
+  {
+    "id": "job-16",
+    "theme": "jobs",
+    "korean": "프로그래머",
+    "translation": "программист",
+    "transcription": "Пхрогрэмŏ"
+  },
+  {
+    "id": "job-17",
+    "theme": "jobs",
+    "korean": "엔지니어",
+    "translation": "инженер",
+    "transcription": "Энджинииŏ"
+  },
+  {
+    "id": "job-18",
+    "theme": "jobs",
+    "korean": "회계사",
+    "translation": "бухгалтер",
+    "transcription": "Хвэгэса"
+  },
+  {
+    "id": "job-19",
+    "theme": "jobs",
+    "korean": "은행원",
+    "translation": "банковский работник",
+    "transcription": "Ынхэнвон"
+  },
+  {
+    "id": "job-20",
+    "theme": "jobs",
+    "korean": "판매원",
+    "translation": "продавец",
+    "transcription": "Пхальмэвон"
+  },
+  {
+    "id": "job-21",
+    "theme": "jobs",
+    "korean": "미용사",
+    "translation": "парикмахер",
+    "transcription": "Мийонгса"
+  },
+  {
+    "id": "job-22",
+    "theme": "jobs",
+    "korean": "가수",
+    "translation": "певец",
+    "transcription": "Касу"
+  },
+  {
+    "id": "job-23",
+    "theme": "jobs",
+    "korean": "배우",
+    "translation": "актёр",
+    "transcription": "Пэу"
+  },
+  {
+    "id": "job-24",
+    "theme": "jobs",
+    "korean": "감독",
+    "translation": "режиссёр",
+    "transcription": "Камдок"
+  },
+  {
+    "id": "job-25",
+    "theme": "jobs",
+    "korean": "작가",
+    "translation": "писатель",
+    "transcription": "Чакка"
+  },
+  {
+    "id": "job-26",
+    "theme": "jobs",
+    "korean": "모델",
+    "translation": "модель",
+    "transcription": "Модель"
+  },
+  {
+    "id": "job-27",
+    "theme": "jobs",
+    "korean": "약사",
+    "translation": "фармацевт",
+    "transcription": "Якса"
+  },
+  {
+    "id": "job-28",
+    "theme": "jobs",
+    "korean": "치과의사",
+    "translation": "стоматолог",
+    "transcription": "Чхигваыса"
+  },
+  {
+    "id": "job-29",
+    "theme": "jobs",
+    "korean": "물리치료사",
+    "translation": "физиотерапевт",
+    "transcription": "Мульри чхирёса"
+  },
+  {
+    "id": "job-30",
+    "theme": "jobs",
+    "korean": "운동선수",
+    "translation": "спортсмен",
+    "transcription": "Ундон сонсу"
+  },
+  {
+    "id": "job-31",
+    "theme": "jobs",
+    "korean": "요가강사",
+    "translation": "инструктор по йоге",
+    "transcription": "Йогаканса"
+  },
+  {
+    "id": "job-32",
+    "theme": "jobs",
+    "korean": "헤어 디자이너",
+    "translation": "парикмахер-дизайнер",
+    "transcription": "Хэŏ диджаинŏ"
+  },
+  {
+    "id": "job-33",
+    "theme": "jobs",
+    "korean": "메이크업 아티스트",
+    "translation": "визажист",
+    "transcription": "Мэйкхŏ апатистŭ"
+  },
+  {
+    "id": "job-34",
+    "theme": "jobs",
+    "korean": "사회복지사",
+    "translation": "социальный работник",
+    "transcription": "Сахвэ бокчиса"
+  },
+  {
+    "id": "job-35",
+    "theme": "jobs",
+    "korean": "번역가",
+    "translation": "переводчик",
+    "transcription": "Пŏннёкка"
+  },
+  {
+    "id": "job-36",
+    "theme": "jobs",
+    "korean": "통역사",
+    "translation": "устный переводчик",
+    "transcription": "Тхоннёкса"
+  },
+  {
+    "id": "job-37",
+    "theme": "jobs",
+    "korean": "정비사",
+    "translation": "автомеханик",
+    "transcription": "Чŏнбиса"
+  },
+  {
+    "id": "job-38",
+    "theme": "jobs",
+    "korean": "세일즈맨",
+    "translation": "продавец-консультант",
+    "transcription": "Сэйджы мэн"
+  },
+  {
+    "id": "job-39",
+    "theme": "jobs",
+    "korean": "승무원",
+    "translation": "бортпроводник",
+    "transcription": "Сынмувон"
+  },
+  {
+    "id": "job-40",
+    "theme": "jobs",
+    "korean": "파일럿",
+    "translation": "пилот",
+    "transcription": "Пхайллŏтхŭ"
+  },
+  {
+    "id": "job-41",
+    "theme": "jobs",
+    "korean": "농부",
+    "translation": "фермер",
+    "transcription": "Нонбу"
+  },
+  {
+    "id": "job-42",
+    "theme": "jobs",
+    "korean": "어부",
+    "translation": "рыбак",
+    "transcription": "Обу"
+  },
+  {
+    "id": "trans-1",
+    "theme": "transport",
+    "korean": "버스",
+    "translation": "автобус",
+    "transcription": "Пŏсŭ"
+  },
+  {
+    "id": "trans-2",
+    "theme": "transport",
+    "korean": "지하철",
+    "translation": "метро",
+    "transcription": "Чихачхŏль"
+  },
+  {
+    "id": "trans-3",
+    "theme": "transport",
+    "korean": "택시",
+    "translation": "такси",
+    "transcription": "Тхэксси"
+  },
+  {
+    "id": "trans-4",
+    "theme": "transport",
+    "korean": "기차",
+    "translation": "поезд",
+    "transcription": "Кичха"
+  },
+  {
+    "id": "trans-5",
+    "theme": "transport",
+    "korean": "비행기",
+    "translation": "самолёт",
+    "transcription": "Биэнги"
+  },
+  {
+    "id": "trans-6",
+    "theme": "transport",
+    "korean": "배",
+    "translation": "корабль",
+    "transcription": "Пэ"
+  },
+  {
+    "id": "trans-7",
+    "theme": "transport",
+    "korean": "자동차",
+    "translation": "автомобиль",
+    "transcription": "Чадончха"
+  },
+  {
+    "id": "trans-8",
+    "theme": "transport",
+    "korean": "오토바이",
+    "translation": "мотоцикл",
+    "transcription": "Отхобай"
+  },
+  {
+    "id": "trans-9",
+    "theme": "transport",
+    "korean": "자전거",
+    "translation": "велосипед",
+    "transcription": "Чаджŏнгŏ"
+  },
+  {
+    "id": "trans-10",
+    "theme": "transport",
+    "korean": "킥보드",
+    "translation": "самокат",
+    "transcription": "Кикподŭ"
+  },
+  {
+    "id": "trans-11",
+    "theme": "transport",
+    "korean": "도로",
+    "translation": "дорога",
+    "transcription": "Торо"
+  },
+  {
+    "id": "trans-12",
+    "theme": "transport",
+    "korean": "고속도로",
+    "translation": "шоссе",
+    "transcription": "Косокторо"
+  },
+  {
+    "id": "trans-13",
+    "theme": "transport",
+    "korean": "교통",
+    "translation": "транспорт",
+    "transcription": "Кётхон"
+  },
+  {
+    "id": "trans-14",
+    "theme": "transport",
+    "korean": "교통카드",
+    "translation": "транспортная карта",
+    "transcription": "Кётхон кхадŭ"
+  },
+  {
+    "id": "trans-15",
+    "theme": "transport",
+    "korean": "운전면허",
+    "translation": "водительские права",
+    "transcription": "Унджŏнмьŏнхŏ"
+  },
+  {
+    "id": "trans-16",
+    "theme": "transport",
+    "korean": "주차",
+    "translation": "парковка",
+    "transcription": "Чучха"
+  },
+  {
+    "id": "trans-17",
+    "theme": "transport",
+    "korean": "신호등",
+    "translation": "светофор",
+    "transcription": "Синходын"
+  },
+  {
+    "id": "trans-18",
+    "theme": "transport",
+    "korean": "횡단보도",
+    "translation": "пешеходный переход",
+    "transcription": "Хэнданбодо"
+  },
+  {
+    "id": "trans-19",
+    "theme": "transport",
+    "korean": "렌터카",
+    "translation": "аренда авто",
+    "transcription": "Рентхŏка"
+  },
+  {
+    "id": "trans-20",
+    "theme": "transport",
+    "korean": "전기차",
+    "translation": "электромобиль",
+    "transcription": "Чŏнгичха"
+  },
+  {
+    "id": "trans-21",
+    "theme": "transport",
+    "korean": "하이브리드",
+    "translation": "гибрид",
+    "transcription": "Хайбридŭ"
+  },
+  {
+    "id": "trans-22",
+    "theme": "transport",
+    "korean": "첫차",
+    "translation": "первый рейс",
+    "transcription": "Чхотча"
+  },
+  {
+    "id": "trans-23",
+    "theme": "transport",
+    "korean": "막차",
+    "translation": "последний рейс",
+    "transcription": "Макча"
+  },
+  {
+    "id": "trans-24",
+    "theme": "transport",
+    "korean": "환승",
+    "translation": "пересадка",
+    "transcription": "Хвансын"
+  },
+  {
+    "id": "trans-25",
+    "theme": "transport",
+    "korean": "카풀",
+    "translation": "совместная поездка",
+    "transcription": "Кхапхуль"
+  },
+  {
+    "id": "trans-26",
+    "theme": "transport",
+    "korean": "도보",
+    "translation": "пешком",
+    "transcription": "Тобо"
+  },
+  {
+    "id": "trans-27",
+    "theme": "transport",
+    "korean": "우회전",
+    "translation": "поворот направо",
+    "transcription": "Ухвэджŏн"
+  },
+  {
+    "id": "trans-28",
+    "theme": "transport",
+    "korean": "좌회전",
+    "translation": "поворот налево",
+    "transcription": "Чвахвэджŏн"
+  },
+  {
+    "id": "trans-29",
+    "theme": "transport",
+    "korean": "직진",
+    "translation": "прямо",
+    "transcription": "Чикчин"
+  },
+  {
+    "id": "trans-30",
+    "theme": "transport",
+    "korean": "유턴",
+    "translation": "разворот",
+    "transcription": "Ютхŏн"
+  },
+  {
+    "id": "trans-31",
+    "theme": "transport",
+    "korean": "속도",
+    "translation": "скорость",
+    "transcription": "Сокто"
+  },
+  {
+    "id": "trans-32",
+    "theme": "transport",
+    "korean": "교통사고",
+    "translation": "дорожно-транспортное происшествие",
+    "transcription": "Кётхон саго"
+  },
+  {
+    "id": "trans-33",
+    "theme": "transport",
+    "korean": "톨게이트",
+    "translation": "пункт оплаты проезда",
+    "transcription": "Тхолгэйтхŭ"
+  },
+  {
+    "id": "trans-34",
+    "theme": "transport",
+    "korean": "하차",
+    "translation": "выход из транспорта",
+    "transcription": "Хачха"
+  },
+  {
+    "id": "trans-35",
+    "theme": "transport",
+    "korean": "승차",
+    "translation": "посадка в транспорт",
+    "transcription": "Сынчха"
+  },
+  {
+    "id": "trans-36",
+    "theme": "transport",
+    "korean": "노선",
+    "translation": "маршрут",
+    "transcription": "Носŏн"
+  },
+  {
+    "id": "trans-37",
+    "theme": "transport",
+    "korean": "정체",
+    "translation": "пробка на дороге",
+    "transcription": "Чŏнчхэ"
+  },
+  {
+    "id": "trans-38",
+    "theme": "transport",
+    "korean": "과속",
+    "translation": "превышение скорости",
+    "transcription": "Касок"
+  },
+  {
+    "id": "trans-39",
+    "theme": "transport",
+    "korean": "교량",
+    "translation": "мост (большой)",
+    "transcription": "Корян"
+  },
+  {
+    "id": "trans-40",
+    "theme": "transport",
+    "korean": "터널",
+    "translation": "туннель",
+    "transcription": "Тхŏннель"
+  },
+  {
+    "id": "trans-41",
+    "theme": "transport",
+    "korean": "자전거 도로",
+    "translation": "велодорожка",
+    "transcription": "Чаджŏнгŏ-доро"
+  },
+  {
+    "id": "health-1",
+    "theme": "health",
+    "korean": "몸",
+    "translation": "тело",
+    "transcription": "Мом"
+  },
+  {
+    "id": "health-2",
+    "theme": "health",
+    "korean": "머리",
+    "translation": "голова",
+    "transcription": "Мŏри"
+  },
+  {
+    "id": "health-3",
+    "theme": "health",
+    "korean": "얼굴",
+    "translation": "лицо",
+    "transcription": "Ольгуль"
+  },
+  {
+    "id": "health-4",
+    "theme": "health",
+    "korean": "눈",
+    "translation": "глаз",
+    "transcription": "Нун"
+  },
+  {
+    "id": "health-5",
+    "theme": "health",
+    "korean": "코",
+    "translation": "нос",
+    "transcription": "Ко"
+  },
+  {
+    "id": "health-6",
+    "theme": "health",
+    "korean": "입",
+    "translation": "рот",
+    "transcription": "Ип"
+  },
+  {
+    "id": "health-7",
+    "theme": "health",
+    "korean": "이",
+    "translation": "зуб",
+    "transcription": "И"
+  },
+  {
+    "id": "health-8",
+    "theme": "health",
+    "korean": "혀",
+    "translation": "язык",
+    "transcription": "Хё"
+  },
+  {
+    "id": "health-9",
+    "theme": "health",
+    "korean": "귀",
+    "translation": "ухо",
+    "transcription": "Кви"
+  },
+  {
+    "id": "health-10",
+    "theme": "health",
+    "korean": "목",
+    "translation": "шея",
+    "transcription": "Мок"
+  },
+  {
+    "id": "health-11",
+    "theme": "health",
+    "korean": "어깨",
+    "translation": "плечо",
+    "transcription": "Оккэ"
+  },
+  {
+    "id": "health-12",
+    "theme": "health",
+    "korean": "팔",
+    "translation": "рука",
+    "transcription": "Пхаль"
+  },
+  {
+    "id": "health-13",
+    "theme": "health",
+    "korean": "손",
+    "translation": "кисть",
+    "transcription": "Сон"
+  },
+  {
+    "id": "health-14",
+    "theme": "health",
+    "korean": "손가락",
+    "translation": "палец",
+    "transcription": "Сонккарак"
+  },
+  {
+    "id": "health-15",
+    "theme": "health",
+    "korean": "다리",
+    "translation": "нога",
+    "transcription": "Тари"
+  },
+  {
+    "id": "health-16",
+    "theme": "health",
+    "korean": "발",
+    "translation": "ступня",
+    "transcription": "Паль"
+  },
+  {
+    "id": "health-17",
+    "theme": "health",
+    "korean": "발가락",
+    "translation": "палец ноги",
+    "transcription": "Пальгарак"
+  },
+  {
+    "id": "health-18",
+    "theme": "health",
+    "korean": "가슴",
+    "translation": "грудь",
+    "transcription": "Касŭм"
+  },
+  {
+    "id": "health-19",
+    "theme": "health",
+    "korean": "배",
+    "translation": "живот",
+    "transcription": "Пэ"
+  },
+  {
+    "id": "health-20",
+    "theme": "health",
+    "korean": "등",
+    "translation": "спина",
+    "transcription": "Тŭн"
+  },
+  {
+    "id": "health-21",
+    "theme": "health",
+    "korean": "허리",
+    "translation": "поясница",
+    "transcription": "Хŏри"
+  },
+  {
+    "id": "health-22",
+    "theme": "health",
+    "korean": "엉덩이",
+    "translation": "ягодицы",
+    "transcription": "Ондŏнъи"
+  },
+  {
+    "id": "health-23",
+    "theme": "health",
+    "korean": "심장",
+    "translation": "сердце",
+    "transcription": "Симджан"
+  },
+  {
+    "id": "health-24",
+    "theme": "health",
+    "korean": "폐",
+    "translation": "лёгкое",
+    "transcription": "Пхэ"
+  },
+  {
+    "id": "health-25",
+    "theme": "health",
+    "korean": "간",
+    "translation": "печень",
+    "transcription": "Кан"
+  },
+  {
+    "id": "health-26",
+    "theme": "health",
+    "korean": "위",
+    "translation": "желудок",
+    "transcription": "Ви"
+  },
+  {
+    "id": "health-27",
+    "theme": "health",
+    "korean": "장",
+    "translation": "кишечник",
+    "transcription": "Чан"
+  },
+  {
+    "id": "health-28",
+    "theme": "health",
+    "korean": "피",
+    "translation": "кровь",
+    "transcription": "Пхи"
+  },
+  {
+    "id": "health-29",
+    "theme": "health",
+    "korean": "뼈",
+    "translation": "кость",
+    "transcription": "Ппё"
+  },
+  {
+    "id": "health-30",
+    "theme": "health",
+    "korean": "근육",
+    "translation": "мышца",
+    "transcription": "Кынынйок"
+  },
+  {
+    "id": "health-31",
+    "theme": "health",
+    "korean": "관절",
+    "translation": "сустав",
+    "transcription": "Кванчŏль"
+  },
+  {
+    "id": "health-32",
+    "theme": "health",
+    "korean": "피부",
+    "translation": "кожа",
+    "transcription": "Пхибу"
+  },
+  {
+    "id": "health-33",
+    "theme": "health",
+    "korean": "알레르기",
+    "translation": "аллергия",
+    "transcription": "Аллеллŏги"
+  },
+  {
+    "id": "health-34",
+    "theme": "health",
+    "korean": "감기",
+    "translation": "простуда",
+    "transcription": "Камги"
+  },
+  {
+    "id": "health-35",
+    "theme": "health",
+    "korean": "열",
+    "translation": "температура (лихорадка)",
+    "transcription": "Йŏль"
+  },
+  {
+    "id": "health-36",
+    "theme": "health",
+    "korean": "기침",
+    "translation": "кашель",
+    "transcription": "Кичхим"
+  },
+  {
+    "id": "health-37",
+    "theme": "health",
+    "korean": "콧물",
+    "translation": "насморк",
+    "transcription": "Конмуль"
+  },
+  {
+    "id": "health-38",
+    "theme": "health",
+    "korean": "두통",
+    "translation": "головная боль",
+    "transcription": "Тутхон"
+  },
+  {
+    "id": "health-39",
+    "theme": "health",
+    "korean": "복통",
+    "translation": "боль в животе",
+    "transcription": "Поктхон"
+  },
+  {
+    "id": "health-40",
+    "theme": "health",
+    "korean": "설사",
+    "translation": "диарея",
+    "transcription": "Сŏльса"
+  },
+  {
+    "id": "health-41",
+    "theme": "health",
+    "korean": "변비",
+    "translation": "запор",
+    "transcription": "Пьŏнби"
+  },
+  {
+    "id": "health-42",
+    "theme": "health",
+    "korean": "멀미",
+    "translation": "морская болезнь",
+    "transcription": "Мŏлми"
+  },
+  {
+    "id": "health-43",
+    "theme": "health",
+    "korean": "상처",
+    "translation": "рана",
+    "transcription": "Сангчхŏ"
+  },
+  {
+    "id": "health-44",
+    "theme": "health",
+    "korean": "화상",
+    "translation": "ожог",
+    "transcription": "Хвасан"
+  },
+  {
+    "id": "health-45",
+    "theme": "health",
+    "korean": "골절",
+    "translation": "перелом",
+    "transcription": "Кольчŏль"
+  },
+  {
+    "id": "health-46",
+    "theme": "health",
+    "korean": "염증",
+    "translation": "воспаление",
+    "transcription": "Йŏмчжŏн"
+  },
+  {
+    "id": "health-47",
+    "theme": "health",
+    "korean": "주사",
+    "translation": "укол",
+    "transcription": "Чуса"
+  },
+  {
+    "id": "health-48",
+    "theme": "health",
+    "korean": "약",
+    "translation": "лекарство",
+    "transcription": "Як"
+  },
+  {
+    "id": "health-49",
+    "theme": "health",
+    "korean": "처방전",
+    "translation": "рецепт",
+    "transcription": "Чхŏбанчŏн"
+  },
+  {
+    "id": "health-50",
+    "theme": "health",
+    "korean": "건강검진",
+    "translation": "медосмотр",
+    "transcription": "Кŏнгангŏмчин"
+  },
+  {
+    "id": "health-51",
+    "theme": "health",
+    "korean": "입술",
+    "translation": "губа",
+    "transcription": "Ипсуль"
+  },
+  {
+    "id": "health-52",
+    "theme": "health",
+    "korean": "턱",
+    "translation": "подбородок",
+    "transcription": "Тŏк"
+  },
+  {
+    "id": "health-53",
+    "theme": "health",
+    "korean": "뺨",
+    "translation": "щёка",
+    "transcription": "Ппям"
+  },
+  {
+    "id": "health-54",
+    "theme": "health",
+    "korean": "눈썹",
+    "translation": "бровь",
+    "transcription": "Нунсоп"
+  },
+  {
+    "id": "health-55",
+    "theme": "health",
+    "korean": "속눈썹",
+    "translation": "ресницы",
+    "transcription": "Согнунсоп"
+  },
+  {
+    "id": "health-56",
+    "theme": "health",
+    "korean": "갈비뼈",
+    "translation": "рёбра",
+    "transcription": "Кальбиппё"
+  },
+  {
+    "id": "health-57",
+    "theme": "health",
+    "korean": "손목",
+    "translation": "запястье",
+    "transcription": "Сонмок"
+  },
+  {
+    "id": "health-58",
+    "theme": "health",
+    "korean": "발목",
+    "translation": "лодыжка",
+    "transcription": "Пальмок"
+  },
+  {
+    "id": "health-59",
+    "theme": "health",
+    "korean": "호흡",
+    "translation": "дыхание",
+    "transcription": "Хохŭп"
+  },
+  {
+    "id": "health-60",
+    "theme": "health",
+    "korean": "성대",
+    "translation": "голосовые связки",
+    "transcription": "Сŏнгдэ"
+  }
+]

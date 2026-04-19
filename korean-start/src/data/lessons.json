@@ -1,0 +1,1081 @@
+[
+  {
+    "id": "reading-family",
+    "title": "Моя семья",
+    "description": "Простой текст о семье и дне недели.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "안녕하세요.",
+        "translation": "Здравствуйте.",
+        "transcription": "Аннёнъхасэё."
+      },
+      {
+        "id": "s2",
+        "korean": "저의 가족은 네 사람입니다.",
+        "translation": "В моей семье четыре человека.",
+        "transcription": "Чоэ каджогын не сарамимнида."
+      },
+      {
+        "id": "s3",
+        "korean": "어머니와 아버지는 집에 있어요.",
+        "translation": "Мама и папа дома.",
+        "transcription": "Омонива абоджинын чибе иссоё."
+      },
+      {
+        "id": "s4",
+        "korean": "저는 친구와 월요일에 공부해요.",
+        "translation": "Я учусь с другом в понедельник.",
+        "transcription": "Чонын чхингува ворёире конбухэё."
+      },
+      {
+        "id": "s5",
+        "korean": "저녁에 가족과 밥을 먹어요.",
+        "translation": "Вечером я ем рис с семьей.",
+        "transcription": "Чоннёге каджокква пабыль могоё."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "가족",
+        "translation": "семья",
+        "transcription": "Каджок"
+      },
+      {
+        "korean": "어머니",
+        "translation": "мама",
+        "transcription": "Омони"
+      },
+      {
+        "korean": "아버지",
+        "translation": "папа",
+        "transcription": "Абоджи"
+      },
+      {
+        "korean": "친구",
+        "translation": "друг",
+        "transcription": "Чхингу"
+      },
+      {
+        "korean": "월요일",
+        "translation": "понедельник",
+        "transcription": "Ворёиль"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Сколько человек в семье героя?",
+        "options": ["Два", "Четыре", "Пять"],
+        "correctAnswer": "Четыре"
+      },
+      {
+        "id": "q2",
+        "question": "С кем герой учится?",
+        "options": ["С братом", "С другом", "Один"],
+        "correctAnswer": "С другом"
+      },
+      {
+        "id": "q3",
+        "question": "Когда герой ест с семьей?",
+        "options": ["Утром", "Вечером", "Днем"],
+        "correctAnswer": "Вечером"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Я учусь в школе.'",
+      "tokens": ["공부해요", "저는", "학교에서"],
+      "correctOrder": ["저는", "학교에서", "공부해요"]
+    }
+  },
+  {
+    "id": "reading-restaurant",
+    "title": "В ресторане",
+    "description": "Небольшой диалог о еде и напитках.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "저는 식당에 가요.",
+        "translation": "Я иду в ресторан.",
+        "transcription": "Чонын сиктанъэ каё."
+      },
+      {
+        "id": "s2",
+        "korean": "식당에서 밥과 김치를 먹어요.",
+        "translation": "В ресторане я ем рис и кимчи.",
+        "transcription": "Сиктанъэсо папква кимчхирыль могоё."
+      },
+      {
+        "id": "s3",
+        "korean": "친구도 물을 마셔요.",
+        "translation": "Друг тоже пьет воду.",
+        "transcription": "Чхингудо мурыль машёё."
+      },
+      {
+        "id": "s4",
+        "korean": "저는 커피를 좋아해요.",
+        "translation": "Я люблю кофе.",
+        "transcription": "Чонын кхопхирыль чоахэё."
+      },
+      {
+        "id": "s5",
+        "korean": "감사합니다.",
+        "translation": "Спасибо.",
+        "transcription": "Камсахамнида."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "식당",
+        "translation": "ресторан",
+        "transcription": "Сиктан"
+      },
+      {
+        "korean": "김치",
+        "translation": "кимчи",
+        "transcription": "Кимчхи"
+      },
+      {
+        "korean": "물",
+        "translation": "вода",
+        "transcription": "Муль"
+      },
+      {
+        "korean": "커피",
+        "translation": "кофе",
+        "transcription": "Кхопхи"
+      },
+      {
+        "korean": "감사합니다",
+        "translation": "спасибо",
+        "transcription": "Камсахамнида"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Куда идет герой?",
+        "options": ["В школу", "В ресторан", "Домой"],
+        "correctAnswer": "В ресторан"
+      },
+      {
+        "id": "q2",
+        "question": "Что друг пьет?",
+        "options": ["Кофе", "Чай", "Воду"],
+        "correctAnswer": "Воду"
+      },
+      {
+        "id": "q3",
+        "question": "Что герой любит?",
+        "options": ["Кимчи", "Кофе", "Молоко"],
+        "correctAnswer": "Кофе"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Друг тоже пьет воду.'",
+      "tokens": ["친구도", "물을", "마셔요"],
+      "correctOrder": ["친구도", "물을", "마셔요"]
+    }
+  },
+  {
+    "id": "reading-my-day",
+    "title": "Мой день",
+    "description": "Текст про обычный день и действия.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "오늘은 화요일이에요.",
+        "translation": "Сегодня вторник.",
+        "transcription": "Онырын хваёириэё."
+      },
+      {
+        "id": "s2",
+        "korean": "아침에 학교에 가요.",
+        "translation": "Утром я иду в школу.",
+        "transcription": "Ачхиме хаккёэ каё."
+      },
+      {
+        "id": "s3",
+        "korean": "학교에서 한국어를 읽고 써요.",
+        "translation": "В школе я читаю и пишу по-корейски.",
+        "transcription": "Хаккёэсо хангугорыль ильго ссоё."
+      },
+      {
+        "id": "s4",
+        "korean": "점심에 친구와 밥을 먹어요.",
+        "translation": "В обед я ем рис с другом.",
+        "transcription": "Чомсиме чхингува пабыль могоё."
+      },
+      {
+        "id": "s5",
+        "korean": "저녁에 집에서 자요.",
+        "translation": "Вечером я сплю дома.",
+        "transcription": "Чоннёге чибэсо чаё."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "화요일",
+        "translation": "вторник",
+        "transcription": "Хваёиль"
+      },
+      {
+        "korean": "아침",
+        "translation": "утро",
+        "transcription": "Ачхим"
+      },
+      {
+        "korean": "학교",
+        "translation": "школа",
+        "transcription": "Хаккё"
+      },
+      {
+        "korean": "점심",
+        "translation": "обед",
+        "transcription": "Чомсим"
+      },
+      {
+        "korean": "저녁",
+        "translation": "вечер",
+        "transcription": "Чонёк"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Какой сегодня день в тексте?",
+        "options": ["Понедельник", "Вторник", "Среда"],
+        "correctAnswer": "Вторник"
+      },
+      {
+        "id": "q2",
+        "question": "Где герой читает и пишет?",
+        "options": ["Дома", "В школе", "В ресторане"],
+        "correctAnswer": "В школе"
+      },
+      {
+        "id": "q3",
+        "question": "Когда герой спит?",
+        "options": ["Утром", "Днем", "Вечером"],
+        "correctAnswer": "Вечером"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Вечером я дома.'",
+      "tokens": ["집에", "저는", "저녁에", "있어요"],
+      "correctOrder": ["저녁에", "저는", "집에", "있어요"]
+    }
+  },
+  {
+    "id": "reading-store",
+    "title": "В магазине",
+    "description": "Диалог о покупке продуктов на рынке.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "안녕하세요.",
+        "translation": "Здравствуйте.",
+        "transcription": "Аннёнъхасэё."
+      },
+      {
+        "id": "s2",
+        "korean": "저는 시장에 가요.",
+        "translation": "Я иду на рынок.",
+        "transcription": "Чонын сиджанэ каё."
+      },
+      {
+        "id": "s3",
+        "korean": "사과하고 우유를 사요.",
+        "translation": "Покупаю яблоко и молоко.",
+        "transcription": "Сагваго уюрыль саё."
+      },
+      {
+        "id": "s4",
+        "korean": "빵과 과일도 사요.",
+        "translation": "Покупаю также хлеб и фрукты.",
+        "transcription": "Ппанква кваильдо саё."
+      },
+      {
+        "id": "s5",
+        "korean": "친구는 김치를 사요.",
+        "translation": "Друг покупает кимчи.",
+        "transcription": "Чхингунын кимчхирыль саё."
+      },
+      {
+        "id": "s6",
+        "korean": "저는 물을 마셔요.",
+        "translation": "Я пью воду.",
+        "transcription": "Чонын мурыль машёё."
+      },
+      {
+        "id": "s7",
+        "korean": "감사합니다.",
+        "translation": "Спасибо.",
+        "transcription": "Камсахамнида."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "시장",
+        "translation": "рынок",
+        "transcription": "Сиджан"
+      },
+      {
+        "korean": "사다",
+        "translation": "покупать",
+        "transcription": "Сада"
+      },
+      {
+        "korean": "사과",
+        "translation": "яблоко",
+        "transcription": "Сагва"
+      },
+      {
+        "korean": "우유",
+        "translation": "молоко",
+        "transcription": "Ую"
+      },
+      {
+        "korean": "빵",
+        "translation": "хлеб",
+        "transcription": "Ппан"
+      },
+      {
+        "korean": "과일",
+        "translation": "фрукты",
+        "transcription": "Кваиль"
+      },
+      {
+        "korean": "김치",
+        "translation": "кимчи",
+        "transcription": "Кимчхи"
+      },
+      {
+        "korean": "물",
+        "translation": "вода",
+        "transcription": "Муль"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Куда идёт рассказчик?",
+        "options": ["В школу", "На рынок", "В больницу"],
+        "correctAnswer": "На рынок"
+      },
+      {
+        "id": "q2",
+        "question": "Что покупает друг?",
+        "options": ["Воду", "Кимчи", "Хлеб"],
+        "correctAnswer": "Кимчи"
+      },
+      {
+        "id": "q3",
+        "question": "Что пьёт рассказчик?",
+        "options": ["Кофе", "Чай", "Воду"],
+        "correctAnswer": "Воду"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Я иду на рынок.'",
+      "tokens": ["시장에", "저는", "가요"],
+      "correctOrder": ["저는", "시장에", "가요"]
+    }
+  },
+  {
+    "id": "reading-doctor",
+    "title": "У врача",
+    "description": "Простой диалог о самочувствии в больнице.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "안녕하세요.",
+        "translation": "Здравствуйте.",
+        "transcription": "Аннёнъхасэё."
+      },
+      {
+        "id": "s2",
+        "korean": "저는 병원에 가요.",
+        "translation": "Я иду в больницу.",
+        "transcription": "Чонын пёнвонэ каё."
+      },
+      {
+        "id": "s3",
+        "korean": "의사는 저를 봐요.",
+        "translation": "Врач меня осматривает.",
+        "transcription": "Ысанын чорыль пваё."
+      },
+      {
+        "id": "s4",
+        "korean": "머리가 아파요.",
+        "translation": "Болит голова.",
+        "transcription": "Мŏрига апхайо."
+      },
+      {
+        "id": "s5",
+        "korean": "목도 아파요.",
+        "translation": "Болит горло.",
+        "transcription": "Мокто апхайо."
+      },
+      {
+        "id": "s6",
+        "korean": "간호사는 약을 주어요.",
+        "translation": "Медсестра даёт лекарство.",
+        "transcription": "Канхосанын ягыль чуŏё."
+      },
+      {
+        "id": "s7",
+        "korean": "감사합니다.",
+        "translation": "Спасибо.",
+        "transcription": "Камсахамнида."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "병원",
+        "translation": "больница",
+        "transcription": "Пёнвон"
+      },
+      {
+        "korean": "의사",
+        "translation": "врач",
+        "transcription": "Ыса"
+      },
+      {
+        "korean": "간호사",
+        "translation": "медсестра",
+        "transcription": "Канхоса"
+      },
+      {
+        "korean": "머리",
+        "translation": "голова",
+        "transcription": "Мŏри"
+      },
+      {
+        "korean": "목",
+        "translation": "шея",
+        "transcription": "Мок"
+      },
+      {
+        "korean": "약",
+        "translation": "лекарство",
+        "transcription": "Як"
+      },
+      {
+        "korean": "주다",
+        "translation": "давать",
+        "transcription": "Чуда"
+      },
+      {
+        "korean": "보다",
+        "translation": "смотреть",
+        "transcription": "Пода"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Куда приходит рассказчик?",
+        "options": ["В школу", "В больницу", "На рынок"],
+        "correctAnswer": "В больницу"
+      },
+      {
+        "id": "q2",
+        "question": "Что болит у рассказчика?",
+        "options": ["Только нога", "Голова и горло", "Только рука"],
+        "correctAnswer": "Голова и горло"
+      },
+      {
+        "id": "q3",
+        "question": "Кто даёт лекарство?",
+        "options": ["Врач", "Медсестра", "Друг"],
+        "correctAnswer": "Медсестра"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Я иду в больницу.'",
+      "tokens": ["병원에", "저는", "가요"],
+      "correctOrder": ["저는", "병원에", "가요"]
+    }
+  },
+  {
+    "id": "reading-hobby",
+    "title": "Моё хобби",
+    "description": "Текст об увлечениях и свободном времени.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "저는 취미가 있어요.",
+        "translation": "У меня есть хобби.",
+        "transcription": "Чонын чхвимига иссоё."
+      },
+      {
+        "id": "s2",
+        "korean": "저는 영화를 좋아해요.",
+        "translation": "Я люблю кино.",
+        "transcription": "Чонын йŏнхварыль чоахэё."
+      },
+      {
+        "id": "s3",
+        "korean": "독서도 좋아해요.",
+        "translation": "Мне нравится и чтение.",
+        "transcription": "Токсŏдо чоахэё."
+      },
+      {
+        "id": "s4",
+        "korean": "음악을 듣어요.",
+        "translation": "Я слушаю музыку.",
+        "transcription": "Ымакыль тыдаё."
+      },
+      {
+        "id": "s5",
+        "korean": "게임도 좋아해요.",
+        "translation": "Мне нравятся и игры.",
+        "transcription": "Кэимдо чоахэё."
+      },
+      {
+        "id": "s6",
+        "korean": "토요일에 노래해요.",
+        "translation": "В субботу я пою.",
+        "transcription": "Тхоёире норэхэё."
+      },
+      {
+        "id": "s7",
+        "korean": "사진도 좋아해요.",
+        "translation": "Мне нравится и фотография.",
+        "transcription": "Саджиндо чоахэё."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "취미",
+        "translation": "хобби",
+        "transcription": "Чхвими"
+      },
+      {
+        "korean": "영화",
+        "translation": "кино",
+        "transcription": "Йŏнхва"
+      },
+      {
+        "korean": "독서",
+        "translation": "чтение",
+        "transcription": "Токсŏ"
+      },
+      {
+        "korean": "음악",
+        "translation": "музыка",
+        "transcription": "Ымак"
+      },
+      {
+        "korean": "게임",
+        "translation": "игра",
+        "transcription": "Кэим"
+      },
+      {
+        "korean": "노래하다",
+        "translation": "петь",
+        "transcription": "Норэхада"
+      },
+      {
+        "korean": "사진",
+        "translation": "фотография",
+        "transcription": "Саджин"
+      },
+      {
+        "korean": "좋아하다",
+        "translation": "любить (нравится)",
+        "transcription": "Чхоахада"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Что рассказчик любит из перечисленного?",
+        "options": ["Только спорт", "Кино и чтение", "Только воду"],
+        "correctAnswer": "Кино и чтение"
+      },
+      {
+        "id": "q2",
+        "question": "Что рассказчик слушает?",
+        "options": ["Радио", "Музыку", "Подкаст"],
+        "correctAnswer": "Музыку"
+      },
+      {
+        "id": "q3",
+        "question": "Когда рассказчик поёт?",
+        "options": ["В понедельник", "В субботу", "В воскресенье"],
+        "correctAnswer": "В субботу"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Я слушаю музыку.'",
+      "tokens": ["음악을", "저는", "들어요"],
+      "correctOrder": ["저는", "음악을", "들어요"]
+    }
+  },
+  {
+    "id": "reading-weather",
+    "title": "Погода сегодня",
+    "description": "Описание погоды и времён года.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "오늘 날씨가 좋아요.",
+        "translation": "Сегодня хорошая погода.",
+        "transcription": "Онуль нальссига чхоайо."
+      },
+      {
+        "id": "s2",
+        "korean": "봄에는 따뜻해요.",
+        "translation": "Весной тепло.",
+        "transcription": "Поменын таттŭтхэё."
+      },
+      {
+        "id": "s3",
+        "korean": "여름에는 더워요.",
+        "translation": "Летом жарко.",
+        "transcription": "Йŏрыменын тŏвайо."
+      },
+      {
+        "id": "s4",
+        "korean": "가을에는 시원해요.",
+        "translation": "Осенью прохладно.",
+        "transcription": "Каŭленын сивонхэё."
+      },
+      {
+        "id": "s5",
+        "korean": "겨울에는 추워요.",
+        "translation": "Зимой холодно.",
+        "transcription": "Кйŏуленын чувайо."
+      },
+      {
+        "id": "s6",
+        "korean": "비도 와요.",
+        "translation": "Идёт и дождь.",
+        "transcription": "Бидо вайо."
+      },
+      {
+        "id": "s7",
+        "korean": "바람도 있어요.",
+        "translation": "Есть и ветер.",
+        "transcription": "Парамдо иссоё."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "오늘",
+        "translation": "сегодня",
+        "transcription": "Оныль"
+      },
+      {
+        "korean": "날씨",
+        "translation": "погода",
+        "transcription": "Нальсси"
+      },
+      {
+        "korean": "봄",
+        "translation": "весна",
+        "transcription": "Пом"
+      },
+      {
+        "korean": "여름",
+        "translation": "лето",
+        "transcription": "Йŏрым"
+      },
+      {
+        "korean": "가을",
+        "translation": "осень",
+        "transcription": "Каŭль"
+      },
+      {
+        "korean": "겨울",
+        "translation": "зима",
+        "transcription": "Кйŏуль"
+      },
+      {
+        "korean": "비",
+        "translation": "дождь",
+        "transcription": "Би"
+      },
+      {
+        "korean": "바람",
+        "translation": "ветер",
+        "transcription": "Парам"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Какая сегодня погода по настроению текста?",
+        "options": ["Плохая", "Хорошая", "Очень опасная"],
+        "correctAnswer": "Хорошая"
+      },
+      {
+        "id": "q2",
+        "question": "Как зимой по тексту?",
+        "options": ["Жарко", "Холодно", "Тепло"],
+        "correctAnswer": "Холодно"
+      },
+      {
+        "id": "q3",
+        "question": "Что ещё идёт по тексту?",
+        "options": ["Снег", "Дождь", "Туман"],
+        "correctAnswer": "Дождь"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Сегодня хорошая погода.'",
+      "tokens": ["좋아요", "오늘", "날씨가"],
+      "correctOrder": ["오늘", "날씨가", "좋아요"]
+    }
+  },
+  {
+    "id": "reading-library",
+    "title": "Как пройти в библиотеку",
+    "description": "Короткий диалог с указанием направления.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "실례합니다.",
+        "translation": "Извините (привлечь внимание).",
+        "transcription": "Силлехамнида."
+      },
+      {
+        "id": "s2",
+        "korean": "네, 안녕하세요.",
+        "translation": "Да, здравствуйте.",
+        "transcription": "Не, аннёнъхасэё."
+      },
+      {
+        "id": "s3",
+        "korean": "저는 도서관에 가요.",
+        "translation": "Я иду в библиотеку.",
+        "transcription": "Чонын тосŏгванэ каё."
+      },
+      {
+        "id": "s4",
+        "korean": "직원은 말해요.",
+        "translation": "Сотрудник говорит.",
+        "transcription": "Чигвонын мальхэё."
+      },
+      {
+        "id": "s5",
+        "korean": "도서관은 학교 옆에 있어요.",
+        "translation": "Библиотека рядом со школой.",
+        "transcription": "Тосŏгванын хаккё йŏпе иссоё."
+      },
+      {
+        "id": "s6",
+        "korean": "입구에서 도서관을 봐요.",
+        "translation": "У входа видно библиотеку.",
+        "transcription": "Ипкуэсо тосŏгваныль пваё."
+      },
+      {
+        "id": "s7",
+        "korean": "감사합니다.",
+        "translation": "Спасибо.",
+        "transcription": "Камсахамнида."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "실례합니다",
+        "translation": "извините",
+        "transcription": "Силлехамнида"
+      },
+      {
+        "korean": "도서관",
+        "translation": "библиотека",
+        "transcription": "Тосŏгван"
+      },
+      {
+        "korean": "직원",
+        "translation": "сотрудник",
+        "transcription": "Чигвон"
+      },
+      {
+        "korean": "학교",
+        "translation": "школа",
+        "transcription": "Хаккё"
+      },
+      {
+        "korean": "옆",
+        "translation": "рядом",
+        "transcription": "Йŏп"
+      },
+      {
+        "korean": "입구",
+        "translation": "вход",
+        "transcription": "Ипку"
+      },
+      {
+        "korean": "보다",
+        "translation": "смотреть",
+        "transcription": "Пода"
+      },
+      {
+        "korean": "말하다",
+        "translation": "говорить",
+        "transcription": "Мальхада"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Куда идёт рассказчик?",
+        "options": ["В школу", "В библиотеку", "Домой"],
+        "correctAnswer": "В библиотеку"
+      },
+      {
+        "id": "q2",
+        "question": "Где библиотека по словам сотрудника?",
+        "options": ["За рынком", "Рядом со школой", "В метро"],
+        "correctAnswer": "Рядом со школой"
+      },
+      {
+        "id": "q3",
+        "question": "Где по тексту видно библиотеку?",
+        "options": ["У входа", "В метро", "В доме"],
+        "correctAnswer": "У входа"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Библиотека рядом со школой.'",
+      "tokens": ["학교", "도서관은", "옆에", "있어요"],
+      "correctOrder": ["도서관은", "학교", "옆에", "있어요"]
+    }
+  },
+  {
+    "id": "reading-profession",
+    "title": "Моя профессия",
+    "description": "Короткий рассказ о работе и учениках.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "저는 학교에서 일해요.",
+        "translation": "Я работаю в школе.",
+        "transcription": "Чонын хаккёэсо ильхэё."
+      },
+      {
+        "id": "s2",
+        "korean": "저는 선생님이에요.",
+        "translation": "Я учитель.",
+        "transcription": "Чонын сонсэннимиэё."
+      },
+      {
+        "id": "s3",
+        "korean": "학생과 공부해요.",
+        "translation": "Занимаюсь с учеником.",
+        "transcription": "Хакссэнгва конбухэё."
+      },
+      {
+        "id": "s4",
+        "korean": "아침에 일해요.",
+        "translation": "Утром работаю.",
+        "transcription": "Ачхиме ильхэё."
+      },
+      {
+        "id": "s5",
+        "korean": "점심에 밥을 먹어요.",
+        "translation": "В обед ем рис.",
+        "transcription": "Чомсиме пабыль могоё."
+      },
+      {
+        "id": "s6",
+        "korean": "저녁에 집에서 쉬어요.",
+        "translation": "Вечером отдыхаю дома.",
+        "transcription": "Чоннёге чибэсо свиŏё."
+      },
+      {
+        "id": "s7",
+        "korean": "저는 직장이 좋아요.",
+        "translation": "Мне нравится моя работа (место работы).",
+        "transcription": "Чонын чикджанги чхоайо."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "학교",
+        "translation": "школа",
+        "transcription": "Хаккё"
+      },
+      {
+        "korean": "일하다",
+        "translation": "работать",
+        "transcription": "Ильхада"
+      },
+      {
+        "korean": "선생님",
+        "translation": "учитель",
+        "transcription": "Сонсэнним"
+      },
+      {
+        "korean": "학생",
+        "translation": "ученик",
+        "transcription": "Хакссэн"
+      },
+      {
+        "korean": "공부하다",
+        "translation": "учиться",
+        "transcription": "Конбухада"
+      },
+      {
+        "korean": "직장",
+        "translation": "место работы",
+        "transcription": "Чикджан"
+      },
+      {
+        "korean": "쉬다",
+        "translation": "отдыхать",
+        "transcription": "Свида"
+      },
+      {
+        "korean": "좋다",
+        "translation": "хороший",
+        "transcription": "Чхотха"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Где работает рассказчик?",
+        "options": ["В больнице", "В школе", "На рынке"],
+        "correctAnswer": "В школе"
+      },
+      {
+        "id": "q2",
+        "question": "Кем является рассказчик?",
+        "options": ["Учеником", "Учителем", "Врачом"],
+        "correctAnswer": "Учителем"
+      },
+      {
+        "id": "q3",
+        "question": "Где рассказчик отдыхает вечером?",
+        "options": ["В школе", "Дома", "В ресторане"],
+        "correctAnswer": "Дома"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'Я работаю в школе.'",
+      "tokens": ["일해요", "학교에서", "저는"],
+      "correctOrder": ["저는", "학교에서", "일해요"]
+    }
+  },
+  {
+    "id": "reading-weekend",
+    "title": "Планы на выходные",
+    "description": "Текст о предстоящих выходных и встрече с другом.",
+    "sentences": [
+      {
+        "id": "s1",
+        "korean": "오늘은 금요일이에요.",
+        "translation": "Сегодня пятница.",
+        "transcription": "Онырын кŭмёириэё."
+      },
+      {
+        "id": "s2",
+        "korean": "내일은 주말이에요.",
+        "translation": "Завтра выходные.",
+        "transcription": "Нэирын чумальиэё."
+      },
+      {
+        "id": "s3",
+        "korean": "토요일에 친구를 만나요.",
+        "translation": "В субботу встречаю друга.",
+        "transcription": "Тхоёире чхингурыль маннаё."
+      },
+      {
+        "id": "s4",
+        "korean": "식당에서 밥을 먹어요.",
+        "translation": "Ем рис в ресторане.",
+        "transcription": "Сиктанъэсо пабыль могоё."
+      },
+      {
+        "id": "s5",
+        "korean": "영화를 봐요.",
+        "translation": "Смотрю кино.",
+        "transcription": "Йŏнхварыль пваё."
+      },
+      {
+        "id": "s6",
+        "korean": "일요일에 집에서 쉬어요.",
+        "translation": "В воскресенье отдыхаю дома.",
+        "transcription": "Ильёире чибэсо свиŏё."
+      },
+      {
+        "id": "s7",
+        "korean": "월요일에 학교에 가요.",
+        "translation": "В понедельник иду в школу.",
+        "transcription": "Ворёире хаккёэ каё."
+      }
+    ],
+    "glossary": [
+      {
+        "korean": "금요일",
+        "translation": "пятница",
+        "transcription": "Кŭмёиль"
+      },
+      {
+        "korean": "주말",
+        "translation": "выходные",
+        "transcription": "Чумаль"
+      },
+      {
+        "korean": "토요일",
+        "translation": "суббота",
+        "transcription": "Тхоёиль"
+      },
+      {
+        "korean": "일요일",
+        "translation": "воскресенье",
+        "transcription": "Ильёиль"
+      },
+      {
+        "korean": "월요일",
+        "translation": "понедельник",
+        "transcription": "Ворёиль"
+      },
+      {
+        "korean": "친구",
+        "translation": "друг",
+        "transcription": "Чхингу"
+      },
+      {
+        "korean": "만나다",
+        "translation": "встречаться",
+        "transcription": "Маннада"
+      },
+      {
+        "korean": "영화",
+        "translation": "кино",
+        "transcription": "Йŏнхва"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "question": "Когда по тексту выходные?",
+        "options": ["Сегодня", "Завтра", "В понедельник"],
+        "correctAnswer": "Завтра"
+      },
+      {
+        "id": "q2",
+        "question": "Когда рассказчик встречает друга?",
+        "options": ["В пятницу", "В субботу", "В воскресенье"],
+        "correctAnswer": "В субботу"
+      },
+      {
+        "id": "q3",
+        "question": "Что рассказчик делает после еды в ресторане?",
+        "options": ["Спит", "Смотрит кино", "Идёт в школу"],
+        "correctAnswer": "Смотрит кино"
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Соберите фразу: 'В субботу я встречаю друга.'",
+      "tokens": ["친구를", "토요일에", "만나요", "저는"],
+      "correctOrder": ["저는", "토요일에", "친구를", "만나요"]
+    }
+  }
+]
